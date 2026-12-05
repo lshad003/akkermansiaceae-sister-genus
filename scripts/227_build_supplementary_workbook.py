@@ -268,7 +268,8 @@ os.remove(TMP + ".raw")
 z = zipfile.ZipFile(TMP)
 props = "".join(z.read(f).decode("utf-8", "replace") for f in z.namelist() if f.startswith("docProps/"))
 z.close()
-bad = [w for w in ("openpyxl", "python", "Shadmani", "Asdel") if w.lower() in props.lower()]
+bad = [w for w in ("openpyxl", "python") if w.lower() in props.lower()]
+bad += ["author field filled"] if re.search(r"<(dc:creator|cp:lastModifiedBy)[^>]*>[^<]+<", props) else []
 if bad:
     os.remove(TMP)
     fail("file properties contain %s" % bad)
