@@ -1,0 +1,269 @@
+species tree: 60 leaves, 17 free-living genera; closest to the root: UBA4581 1, CALLBE01 2, WTJZ01 3, CAXIBU01 5
+
+GH16_3: 76 copies (Amphibiicola 25, Akkermansia 36, free-living 15); supported splits 34 of 73
+  rooting: root genus Oceaniferula
+    Akkermansia copies 36: sister_Amphibiicola 35 (21 reps), nested_in_Amphibiicola 1 (1 reps)
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__2: Amphibiicola overlap 0 of 3
+    Amphibiicola copies 25: sister_Akkermansia 19 (14 reps), nested_in_Akkermansia 5 (5 reps), unresolved 1 (1 reps)
+      nested_in_Akkermansia NOVEL_sp12_n1__3: Akkermansia overlap 0 of 4
+      nested_in_Akkermansia NOVEL_sp07_n7__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp08_n5__3: Akkermansia overlap 0 of 1
+  rooting: midpoint
+    Akkermansia copies 36: sister_Amphibiicola 35 (21 reps), nested_in_Amphibiicola 1 (1 reps)
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__2: Amphibiicola overlap 0 of 3
+    Amphibiicola copies 25: sister_Akkermansia 19 (14 reps), nested_in_Akkermansia 5 (5 reps), sister_one_free_genus 1 (1 reps)
+      sister_one_free_genus NOVEL_sp08_n5__4: Oceaniferula 
+      nested_in_Akkermansia NOVEL_sp12_n1__3: Akkermansia overlap 0 of 4
+      nested_in_Akkermansia NOVEL_sp07_n7__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp08_n5__3: Akkermansia overlap 0 of 1
+
+GH20: 324 copies (Amphibiicola 153, Akkermansia 126, free-living 45); supported splits 184 of 321
+  rooting: root genus CAXIBU01
+    Akkermansia copies 126: sister_Amphibiicola 114 (24 reps), nested_in_Amphibiicola 4 (2 reps), mixed 8 (7 reps)
+      nested_in_Amphibiicola AKK_clade01_n39_amphibian39__4: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__1: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__15: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__13: Amphibiicola overlap 0 of 2
+    Amphibiicola copies 153: sister_Akkermansia 90 (17 reps), nested_in_Akkermansia 43 (17 reps), mixed 20 (12 reps)
+      nested_in_Akkermansia NOVEL_sp09_n4__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp12_n1__8: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp04_n15__1: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp02_n16__5: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp03_n16__2: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp02_n16__10: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp06_n7__4: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp10_n2__1: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp17_n1__3: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp08_n5__12: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp16_n1__6: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp09_n4__6: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp11_n2__8: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp15_n1__6: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp13_n1__4: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp07_n7__5: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp14_n1__2: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp01_n18__3: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp12_n1__5: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp16_n1__12: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp08_n5__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp07_n7__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__1: Akkermansia overlap 0 of 1
+      ... 18 more in the TSV
+  rooting: midpoint
+    Akkermansia copies 126: sister_Amphibiicola 114 (24 reps), nested_in_Amphibiicola 4 (2 reps), mixed 8 (7 reps)
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__1: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__15: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade01_n39_amphibian39__4: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__13: Amphibiicola overlap 0 of 2
+    Amphibiicola copies 153: sister_Akkermansia 90 (17 reps), nested_in_Akkermansia 43 (17 reps), mixed 19 (12 reps), unresolved 1 (1 reps)
+      nested_in_Akkermansia NOVEL_sp12_n1__5: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp16_n1__12: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp08_n5__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp07_n7__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp16_n1__11: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp12_n1__8: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp04_n15__1: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp02_n16__5: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp03_n16__2: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp02_n16__10: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp06_n7__4: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp10_n2__1: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp17_n1__3: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp08_n5__12: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp16_n1__6: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp09_n4__6: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp11_n2__8: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp15_n1__6: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp13_n1__4: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp07_n7__5: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp14_n1__2: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp01_n18__3: Akkermansia overlap 0 of 9
+      nested_in_Akkermansia NOVEL_sp09_n4__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__1: Akkermansia overlap 0 of 1
+      ... 18 more in the TSV
+
+GH29: 199 copies (Amphibiicola 63, Akkermansia 83, free-living 53); supported splits 106 of 196
+  rooting: root genus WTJZ01
+    Akkermansia copies 83: sister_Amphibiicola 73 (24 reps), nested_in_Amphibiicola 3 (2 reps), sister_one_free_genus 2 (1 reps), mixed 5 (3 reps)
+      sister_one_free_genus AKK_clade23_n1_unknown1__4: CAXIBU01 
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__7: Amphibiicola overlap 1 of 8
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__2: Amphibiicola overlap 1 of 8
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__8: Amphibiicola overlap 1 of 1
+      sister_one_free_genus AKK_clade23_n1_unknown1__11: WTJZ01 
+    Amphibiicola copies 63: sister_Akkermansia 28 (13 reps), nested_in_Akkermansia 25 (15 reps), free_several 3 (3 reps), mixed 7 (5 reps)
+      nested_in_Akkermansia NOVEL_sp05_n7__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp16_n1__7: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp12_n1__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp04_n15__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp02_n16__4: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp02_n16__5: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp03_n16__4: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp10_n2__6: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp17_n1__1: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp08_n5__4: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp01_n18__1: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp09_n4__3: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp15_n1__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp11_n2__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp07_n7__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp14_n1__1: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp08_n5__7: Akkermansia overlap 1 of 1
+      nested_in_Akkermansia NOVEL_sp07_n7__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp09_n4__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp05_n7__5: Akkermansia overlap 4 of 18
+      nested_in_Akkermansia NOVEL_sp16_n1__4: Akkermansia overlap 4 of 18
+      nested_in_Akkermansia NOVEL_sp12_n1__3: Akkermansia overlap 4 of 18
+  rooting: midpoint
+    Akkermansia copies 83: sister_Amphibiicola 73 (24 reps), nested_in_Amphibiicola 3 (2 reps), sister_one_free_genus 2 (1 reps), free_several 1 (1 reps), mixed 2 (2 reps), unresolved 2 (1 reps)
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__7: Amphibiicola overlap 1 of 8
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__2: Amphibiicola overlap 1 of 8
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__8: Amphibiicola overlap 1 of 1
+      sister_one_free_genus AKK_clade23_n1_unknown1__11: WTJZ01 
+      sister_one_free_genus AKK_clade23_n1_unknown1__4: CAXIBU01 
+    Amphibiicola copies 63: sister_Akkermansia 28 (13 reps), nested_in_Akkermansia 25 (15 reps), free_several 3 (3 reps), mixed 2 (2 reps), unresolved 5 (4 reps)
+      nested_in_Akkermansia NOVEL_sp05_n7__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp16_n1__7: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp12_n1__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp04_n15__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp02_n16__4: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp02_n16__5: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp03_n16__4: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp10_n2__6: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp17_n1__1: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp08_n5__4: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp01_n18__1: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp09_n4__3: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp15_n1__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp11_n2__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp07_n7__2: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp14_n1__1: Akkermansia overlap 0 of 2
+      nested_in_Akkermansia NOVEL_sp08_n5__7: Akkermansia overlap 1 of 1
+      nested_in_Akkermansia NOVEL_sp07_n7__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp09_n4__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp05_n7__5: Akkermansia overlap 4 of 18
+      nested_in_Akkermansia NOVEL_sp16_n1__4: Akkermansia overlap 4 of 18
+      nested_in_Akkermansia NOVEL_sp12_n1__3: Akkermansia overlap 4 of 18
+
+GH33: 150 copies (Amphibiicola 50, Akkermansia 67, free-living 33); supported splits 50 of 147
+  rooting: root genus CAXIBU01
+    Akkermansia copies 67: sister_Amphibiicola 27 (19 reps), sister_one_free_genus 1 (1 reps), mixed 12 (6 reps), unresolved 27 (15 reps)
+      sister_one_free_genus AKK_clade17_n3_amphibian3__1: Oceaniferula 
+    Amphibiicola copies 50: sister_Akkermansia 7 (7 reps), nested_in_Akkermansia 5 (5 reps), mixed 20 (15 reps), unresolved 18 (15 reps)
+      nested_in_Akkermansia NOVEL_sp09_n4__1: Akkermansia overlap 0 of 3
+      nested_in_Akkermansia NOVEL_sp11_n2__1: Akkermansia overlap 0 of 3
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 3
+      nested_in_Akkermansia NOVEL_sp07_n7__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__2: Akkermansia overlap 0 of 1
+  rooting: midpoint
+    Akkermansia copies 67: sister_Amphibiicola 27 (19 reps), sister_one_free_genus 1 (1 reps), mixed 12 (6 reps), unresolved 27 (15 reps)
+      sister_one_free_genus AKK_clade17_n3_amphibian3__1: Oceaniferula 
+    Amphibiicola copies 50: sister_Akkermansia 7 (7 reps), nested_in_Akkermansia 5 (5 reps), mixed 20 (15 reps), unresolved 18 (15 reps)
+      nested_in_Akkermansia NOVEL_sp09_n4__1: Akkermansia overlap 0 of 3
+      nested_in_Akkermansia NOVEL_sp11_n2__1: Akkermansia overlap 0 of 3
+      nested_in_Akkermansia NOVEL_sp15_n1__1: Akkermansia overlap 0 of 3
+      nested_in_Akkermansia NOVEL_sp07_n7__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp14_n1__2: Akkermansia overlap 0 of 1
+
+GH35: 75 copies (Amphibiicola 50, Akkermansia 20, free-living 5); supported splits 33 of 72
+  rooting: root genus Oceaniferula
+    Akkermansia copies 20: sister_Amphibiicola 17 (14 reps), mixed 3 (2 reps)
+    Amphibiicola copies 50: sister_Akkermansia 18 (14 reps), mixed 21 (14 reps), unresolved 11 (11 reps)
+  rooting: midpoint
+    Akkermansia copies 20: sister_Amphibiicola 17 (14 reps), unresolved 3 (2 reps)
+    Amphibiicola copies 50: sister_Akkermansia 18 (14 reps), sister_one_free_genus 11 (11 reps), unresolved 21 (14 reps)
+      sister_one_free_genus NOVEL_sp05_n7__3: Oceaniferula 
+      sister_one_free_genus NOVEL_sp16_n1__3: Oceaniferula 
+      sister_one_free_genus NOVEL_sp08_n5__6: Oceaniferula 
+      sister_one_free_genus NOVEL_sp12_n1__5: Oceaniferula 
+      sister_one_free_genus NOVEL_sp04_n15__3: Oceaniferula 
+      sister_one_free_genus NOVEL_sp02_n16__3: Oceaniferula 
+      sister_one_free_genus NOVEL_sp03_n16__1: Oceaniferula 
+      sister_one_free_genus NOVEL_sp06_n7__3: Oceaniferula 
+      sister_one_free_genus NOVEL_sp10_n2__1: Oceaniferula 
+      sister_one_free_genus NOVEL_sp17_n1__1: Oceaniferula 
+      sister_one_free_genus NOVEL_sp13_n1__1: Oceaniferula 
+
+GH95: 185 copies (Amphibiicola 88, Akkermansia 49, free-living 48); supported splits 129 of 182
+  rooting: root genus CAXIBU01
+    Akkermansia copies 49: sister_Amphibiicola 19 (8 reps), nested_in_Amphibiicola 25 (17 reps), mixed 5 (4 reps)
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__2: Amphibiicola overlap 0 of 3
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__5: Amphibiicola overlap 0 of 3
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__5: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__4: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__4: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__7: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade18_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade12_n3_mammal3__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade07_n8_mammal8__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade10_n4_mammal4__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade11_n4_mammal3unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade04_n16_mammal10unknown6__2: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade04_n16_mammal10unknown6__3: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade03_n19_mammal11unknown8__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade13_n3_mammal3__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade20_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade21_n1_mammal1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade04_n16_mammal10unknown6__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade16_n3_unknown2bird1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade14_n3_unknown2mammal1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade14_n3_unknown2mammal1__2: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade15_n3_unknown2mammal1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade08_n6_unknown6__1: Amphibiicola overlap 4 of 4
+    Amphibiicola copies 88: sister_Akkermansia 75 (17 reps), nested_in_Akkermansia 7 (5 reps), mixed 6 (5 reps)
+      nested_in_Akkermansia NOVEL_sp09_n4__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp05_n7__2: Akkermansia overlap 1 of 2
+      nested_in_Akkermansia NOVEL_sp12_n1__4: Akkermansia overlap 1 of 2
+      nested_in_Akkermansia NOVEL_sp09_n4__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__2: Akkermansia overlap 0 of 1
+  rooting: midpoint
+    Akkermansia copies 49: sister_Amphibiicola 19 (8 reps), nested_in_Amphibiicola 25 (17 reps), mixed 5 (4 reps)
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__2: Amphibiicola overlap 0 of 3
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__5: Amphibiicola overlap 0 of 3
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__5: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__4: Amphibiicola overlap 0 of 4
+      nested_in_Amphibiicola AKK_clade09_n5_amphibian4unknown1__4: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade24_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade23_n1_unknown1__7: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade18_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade12_n3_mammal3__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade07_n8_mammal8__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade10_n4_mammal4__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade11_n4_mammal3unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade04_n16_mammal10unknown6__2: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade04_n16_mammal10unknown6__3: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade03_n19_mammal11unknown8__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade13_n3_mammal3__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade20_n1_unknown1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade21_n1_mammal1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade04_n16_mammal10unknown6__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade16_n3_unknown2bird1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade14_n3_unknown2mammal1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade14_n3_unknown2mammal1__2: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade15_n3_unknown2mammal1__1: Amphibiicola overlap 4 of 4
+      nested_in_Amphibiicola AKK_clade08_n6_unknown6__1: Amphibiicola overlap 4 of 4
+    Amphibiicola copies 88: sister_Akkermansia 75 (17 reps), nested_in_Akkermansia 7 (5 reps), mixed 6 (5 reps)
+      nested_in_Akkermansia NOVEL_sp09_n4__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp15_n1__2: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp05_n7__2: Akkermansia overlap 1 of 2
+      nested_in_Akkermansia NOVEL_sp12_n1__4: Akkermansia overlap 1 of 2
+      nested_in_Akkermansia NOVEL_sp09_n4__3: Akkermansia overlap 0 of 1
+      nested_in_Akkermansia NOVEL_sp11_n2__2: Akkermansia overlap 0 of 1

@@ -1,0 +1,13 @@
+family	group	copies	with_other_gut_genus	sister	nested_overlap0	nested_overlap_gt0	one_free_genus	nested_in_free_genus	free_several	mixed	unresolved
+GH16_3	Akkermansia	36	36	35	1	0	0	0	0	0	0
+GH16_3	Amphibiicola	25	24	19	5	0	0	0	0	0	1
+GH20	Akkermansia	126	118	114	4	0	0	0	0	8	0
+GH20	Amphibiicola	153	133	90	43	0	0	0	0	20	0
+GH29	Akkermansia	83	76	73	0	3	2	0	0	5	0
+GH29	Amphibiicola	63	53	28	21	4	0	0	3	7	0
+GH33	Akkermansia	67	27	27	0	0	1	0	0	12	27
+GH33	Amphibiicola	50	12	7	5	0	0	0	0	20	18
+GH35	Akkermansia	20	17	17	0	0	0	0	0	3	0
+GH35	Amphibiicola	50	18	18	0	0	0	0	0	21	11
+GH95	Akkermansia	49	44	19	4	21	0	0	0	5	0
+GH95	Amphibiicola	88	82	75	5	2	0	0	0	6	0

@@ -1,0 +1,32 @@
+== 1. /bigdata/stajichlab/lshad003/akkermansiaceae-sister-genus/tables/TableS1_genome_quality.tsv
+columns: ['genome', 'source', 'completeness', 'contamination', 'contigs', 'rRNA_5S', 'rRNA_16S', 'rRNA_23S', 'tRNA_types', 'species_cluster', 'in_reduced_C286', 'size_Mb', 'gc_percent', 'dist_to_genus_median', 'meets_type_genome_criteria', 'rRNA_16S_validated', 'MIMAG_high_quality', 'N50_bp']
+rows 105 | id genome | completeness completeness | contamination contamination
+EHI n=51 | completeness min 51.24 median 97.85 max 100.00 | contamination max 9.63 | below 70: 7 [(51.24, 'EHM059937'), (53.53, 'EHM059625'), (57.51, 'EHM047852'), (59.72, 'EHM047764'), (62.13, 'EHM059649'), (62.53, 'EHM058357'), (64.77, 'EHM059064')]
+this_study n=54 | completeness min 81.77 median 95.92 max 98.64 | contamination max 3.74 | below 70: 0 []
+MIMAG column MIMAG_high_quality: {'no': 102, 'yes': 3}; yes = ['EHM058340', 'EHM060011', 'UHM973.23044_R.bin.53']
+
+== 3. MAG animals (Table S3, non-EHI rows) in /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/rurik_16s/per_sample_abundance.tsv
+MAG animals: 20 ['STP248', 'UHM1073', 'UHM1080', 'UHM1088', 'UHM1171', 'UHM1210', 'UHM1228', 'UHM1327', 'UHM298', 'UHM905', 'UHM967', 'UHM969', 'UHM973', 'UHM975', 'UHM978', 'UHM979', 'UHM982', 'UHM984', 'UHM989', 'UHM993']
+amplicon rows 941 | MAG animals with amplicon samples: 20
+  STP248 STP248 Caudata Ambystoma jeffersonianum reads 186 percent 1.010211
+  UHM1073 UHM1073-20735 Anura Lithobates clamitans reads 74 percent 0.397038
+  UHM1080 UHM1080-20737 Anura Lithobates clamitans reads 18 percent 0.115023
+  UHM1088 UHM1088-20738 Anura Lithobates clamitans reads 89 percent 0.588274
+  UHM1171 UHM1171-20579 Caudata Pseudotriton ruber reads 29 percent 0.121324
+  UHM1210 UHM1210-20802 Caudata Plethodon metcalfi reads 93 percent 0.584428
+  UHM1228 UHM1228-20813 Caudata Plethodon metcalfi reads 43 percent 0.216537
+  UHM1327 UHM1327-20545 Caudata Desmognathus quadramaculatus reads 108 percent 0.500371
+  UHM298 UHM298-20600 Caudata Desmognathus fuscus reads 14434 percent 42.914908
+  UHM905 UHM905-20598 Caudata Pseudotriton ruber reads 26 percent 0.083184
+  UHM967 UHM967-20744 Anura Lithobates sphenocephalus reads 823 percent 6.569809
+  UHM969 UHM969-20745 Anura Lithobates sphenocephalus reads 107 percent 0.750193
+  UHM973 UHM973-20578 Caudata Ambystoma texanum reads 988 percent 4.700733
+  UHM975 UHM975-20747 Anura Lithobates sphenocephalus reads 1141 percent 7.374136
+  UHM978 UHM978-20749 Anura Lithobates sphenocephalus reads 0 percent 0.000000
+  UHM979 UHM979-20750 Anura Lithobates sphenocephalus reads 157 percent 1.153903
+  UHM982 UHM982-20740 Anura Lithobates clamitans reads 58 percent 0.296085
+  UHM984 UHM984-20751 Anura Lithobates sphenocephalus reads 19 percent 0.184359
+  UHM989 UHM989-20754 Anura Lithobates sphenocephalus reads 144 percent 1.314108
+  UHM993 UHM993-20741 Anura Lithobates clamitans reads 746 percent 3.902490
+prevalence, all host samples: Anura 62/130, Caudata 168/276, Squamata 44/500, Testudines 3/35
+prevalence, MAG animals removed: Anura 51/118, Caudata 160/268, Squamata 44/500, Testudines 3/35

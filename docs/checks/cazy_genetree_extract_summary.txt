@@ -1,0 +1,35 @@
+representatives: 60 (Amphibiicola 17, Akkermansia 24, free-living 19)
+proteins: 150424
+dbCAN files read: 16787; matched to a representative: 62
+representatives with more than one matched file: 2
+   JAPKDA01_rep1_of2: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/dbcan_endo_allphyla/GCA_027619375.1.tsv, /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/dbcan_scaffold/GB_GCA_027619375.1.tsv
+   UBA4581_rep1_of2: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/dbcan_endo_allphyla/GCA_002386905.1.tsv, /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/dbcan_scaffold/GB_GCA_002386905.1.tsv
+family rows in matched files that do not match the representative's proteome (skipped): 0
+
+Presence per family. count162 = repo 162 Count table; matched = genome-matched, no filter;
+filtered = genome-matched, E <= 1e-10 and coverage >= 0.30 (used for the trees).
+GH16_3  count162  Amphibiicola 14/17  Akkermansia 21/24  free-living  8/19
+GH16_3  matched   Amphibiicola 14/17  Akkermansia 21/24  free-living  8/19
+GH16_3  filtered  Amphibiicola 14/17  Akkermansia 21/24  free-living  8/19
+        domains 76, max copies per representative 4, coverage < 0.5: 2
+GH20    count162  Amphibiicola 17/17  Akkermansia 24/24  free-living 10/19
+GH20    matched   Amphibiicola 17/17  Akkermansia 24/24  free-living 10/19
+GH20    filtered  Amphibiicola 17/17  Akkermansia 24/24  free-living 10/19
+        domains 324, max copies per representative 18, coverage < 0.5: 7
+GH29    count162  Amphibiicola 16/17  Akkermansia 24/24  free-living 12/19
+GH29    matched   Amphibiicola 16/17  Akkermansia 24/24  free-living 12/19
+GH29    filtered  Amphibiicola 16/17  Akkermansia 24/24  free-living 12/19
+        domains 199, max copies per representative 12, coverage < 0.5: 5
+GH33    count162  Amphibiicola 17/17  Akkermansia 24/24  free-living  9/19
+GH33    matched   Amphibiicola 17/17  Akkermansia 24/24  free-living  9/19
+GH33    filtered  Amphibiicola 17/17  Akkermansia 24/24  free-living  8/19
+        domains 150, max copies per representative 16, coverage < 0.5: 9
+        FILTER Roseibacillus_rep1_of5: matched 1, filtered 0
+GH35    count162  Amphibiicola 17/17  Akkermansia 14/24  free-living  4/19
+GH35    matched   Amphibiicola 17/17  Akkermansia 14/24  free-living  4/19
+GH35    filtered  Amphibiicola 17/17  Akkermansia 14/24  free-living  4/19
+        domains 75, max copies per representative 6, coverage < 0.5: 0
+GH95    count162  Amphibiicola 17/17  Akkermansia 23/24  free-living 11/19
+GH95    matched   Amphibiicola 17/17  Akkermansia 23/24  free-living 11/19
+GH95    filtered  Amphibiicola 17/17  Akkermansia 23/24  free-living 11/19
+        domains 185, max copies per representative 14, coverage < 0.5: 4

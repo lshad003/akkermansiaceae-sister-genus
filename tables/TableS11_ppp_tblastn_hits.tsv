@@ -1,0 +1,260 @@
+genome	group	zwf_hits	gnd_hits	opcA_hits	SGL_hits	pgl_hits	GH20_hits	GH20_best_identity_percent	GH20_best_alignment_length	GH20_best_evalue
+EHM034529	Akkermansia	0	0	0	0	not searched	8	45.2	546	3.3e-150
+EHM034545	Akkermansia	0	0	0	0	not searched	8	45.2	546	3e-150
+EHM034581	Akkermansia	0	0	0	0	not searched	12	58.8	524	0
+EHM034590	Akkermansia	0	0	0	0	not searched	8	46.2	522	2.6e-160
+EHM034661	Akkermansia	0	0	0	0	not searched	12	58.8	524	0
+EHM034722	Akkermansia	0	0	0	0	not searched	8	38.1	470	2.7e-84
+EHM034775	Akkermansia	0	0	0	0	not searched	13	60.5	405	2.4e-180
+EHM034790	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM034803	Akkermansia	0	0	0	0	not searched	8	45.4	546	8e-151
+EHM034857	Akkermansia	0	0	0	0	not searched	12	58.6	524	0
+EHM034862	Akkermansia	0	0	0	0	not searched	8	45.8	546	8.9e-152
+EHM034884	Akkermansia	0	0	0	0	not searched	8	46.4	530	9.5e-152
+EHM034886	Akkermansia	0	0	0	0	not searched	11	59.4	524	0
+EHM034914	Akkermansia	0	0	0	0	not searched	8	45.4	546	7.6e-151
+EHM035138	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM035162	Akkermansia	0	0	0	0	not searched	8	45.4	546	8e-151
+EHM035226	Akkermansia	0	0	0	0	not searched	8	45.8	546	9e-152
+EHM035248	Akkermansia	0	0	0	0	not searched	8	45.2	546	3.1e-150
+EHM035309	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM035336	Akkermansia	0	0	0	0	not searched	12	58.8	524	0
+EHM035359	Akkermansia	0	0	0	0	not searched	8	45.4	546	1.4e-150
+EHM047745	Akkermansia	0	0	0	0	not searched	5	30.2	437	3.1e-56
+EHM047773	Akkermansia	0	0	0	0	not searched	15	53.0	538	0
+EHM047851	Akkermansia	0	0	0	0	not searched	11	59.2	524	0
+EHM047854	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM047874	Akkermansia	0	0	0	0	not searched	7	49.0	408	3.9e-127
+EHM047973	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM047993	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM058418	Akkermansia	0	0	0	0	not searched	8	45.8	546	8.3e-152
+EHM058433	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM058620	Akkermansia	0	0	0	0	not searched	12	58.6	524	0
+EHM058666	Akkermansia	0	0	0	0	not searched	13	64.2	422	0
+EHM058679	Akkermansia	0	0	0	0	not searched	8	45.8	546	8.9e-152
+EHM058731	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM058868	Akkermansia	0	0	0	0	not searched	8	45.4	546	7.9e-151
+EHM058880	Akkermansia	0	0	0	0	not searched	12	59.5	524	0
+EHM058986	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM059126	Akkermansia	0	0	0	0	not searched	8	45.4	546	5.8e-151
+EHM059156	Akkermansia	0	0	0	0	not searched	12	58.8	524	0
+EHM059209	Akkermansia	0	0	0	0	not searched	8	45.8	546	8.9e-152
+EHM059270	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM059424	Akkermansia	0	0	0	0	not searched	12	59.2	524	0
+EHM059442	Akkermansia	0	0	0	0	not searched	8	45.4	546	1.6e-150
+EHM059595	Akkermansia	0	0	0	0	not searched	8	45.4	546	7.6e-151
+EHM059643	Akkermansia	0	0	0	0	not searched	6	36.3	477	1.1e-83
+EHM059645	Akkermansia	0	0	0	0	not searched	13	59.4	524	0
+EHM059655	Akkermansia	0	0	0	0	not searched	11	59.2	524	0
+EHM059778	Akkermansia	0	0	0	0	not searched	10	59.2	524	0
+EHM059788	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.5e-148
+EHM059835	Akkermansia	0	0	0	0	not searched	6	45.1	546	1.6e-148
+EHM059873	Akkermansia	0	0	0	0	not searched	11	59.2	524	0
+EHM059896	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM059934	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM059995	Akkermansia	0	0	0	0	not searched	7	45.1	546	2.8e-148
+EHM060097	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM060125	Akkermansia	0	0	0	0	not searched	8	45.1	546	1.6e-148
+EHM060165	Akkermansia	0	0	0	0	not searched	7	45.1	546	1.6e-148
+EHM062124	Akkermansia	0	0	0	0	not searched	8	45.1	546	1.5e-148
+EHM062339	Akkermansia	0	0	0	0	not searched	5	45.1	546	1.6e-148
+EHM062382	Akkermansia	0	0	0	0	not searched	10	59.2	524	0
+GB_GCA_004557455.1	Akkermansia	0	0	0	0	not searched	4	33.0	449	2.2e-65
+GB_GCA_015061985.1	Akkermansia	0	0	0	0	not searched	2	28.2	348	1e-27
+GB_GCA_015062005.1	Akkermansia	0	0	0	0	not searched	3	27.9	247	7.6e-23
+GB_GCA_015062015.1	Akkermansia	0	0	0	0	not searched	3	30.7	538	2.9e-70
+GB_GCA_015062045.1	Akkermansia	0	0	0	0	not searched	3	30.8	543	7.3e-71
+GB_GCA_015062055.1	Akkermansia	0	0	0	0	not searched	3	30.6	568	1.3e-60
+GB_GCA_017379255.1	Akkermansia	0	0	0	0	not searched	6	34.6	460	1.1e-53
+GB_GCA_017398765.1	Akkermansia	0	0	0	0	not searched	1	29.9	261	1.4e-23
+GB_GCA_017409465.1	Akkermansia	0	0	0	0	not searched	2	29.7	249	7.6e-24
+GB_GCA_017415555.1	Akkermansia	0	0	0	0	not searched	3	33.6	539	6.1e-81
+GB_GCA_017415995.1	Akkermansia	0	0	0	0	not searched	3	32.2	541	5.1e-71
+GB_GCA_017435365.1	Akkermansia	0	0	0	0	not searched	4	32.8	476	1.1e-56
+GB_GCA_017435505.1	Akkermansia	0	0	0	0	not searched	2	29.3	280	1.1e-28
+GB_GCA_017472085.1	Akkermansia	0	0	0	0	not searched	3	30.0	446	3.4e-47
+GB_GCA_017521145.1	Akkermansia	0	0	0	0	not searched	7	34.9	450	2.7e-55
+GB_GCA_017546445.1	Akkermansia	0	0	0	0	not searched	5	31.5	539	1e-60
+GB_GCA_017555205.1	Akkermansia	0	0	0	0	not searched	4	31.7	546	4.9e-75
+GB_GCA_017555465.1	Akkermansia	0	0	0	0	not searched	5	34.6	462	2e-67
+GB_GCA_017558555.1	Akkermansia	0	0	0	0	not searched	5	30.0	443	9.2e-48
+GB_GCA_017937215.1	Akkermansia	0	0	0	0	not searched	5	31.1	511	1e-51
+GB_GCA_019114365.1	Akkermansia	0	0	0	0	not searched	4	35.0	449	3.5e-69
+GB_GCA_019115065.1	Akkermansia	0	0	0	0	not searched	3	31.9	529	9.4e-73
+GB_GCA_021200315.1	Akkermansia	0	0	0	0	not searched	4	33.1	568	5.9e-81
+GB_GCA_022510805.1	Akkermansia	0	0	0	0	not searched	4	30.6	268	3.9e-27
+GB_GCA_022787425.1	Akkermansia	0	0	0	0	not searched	4	30.7	563	7.2e-75
+GB_GCA_024405435.1	Akkermansia	0	0	0	0	not searched	4	32.5	382	1.4e-46
+GB_GCA_024405455.1	Akkermansia	0	0	0	0	not searched	4	31.9	379	6.3e-47
+GB_GCA_030523775.1	Akkermansia	0	0	0	0	not searched	4	30.3	380	3.2e-44
+GB_GCA_030525455.1	Akkermansia	0	0	0	0	not searched	5	33.7	498	6.7e-79
+GB_GCA_030531305.1	Akkermansia	0	0	0	0	not searched	4	32.2	379	4.8e-48
+GB_GCA_030535875.1	Akkermansia	0	0	0	0	not searched	3	32.7	539	1.5e-75
+GB_GCA_036644695.1	Akkermansia	0	0	0	0	not searched	7	51.5	536	0
+GB_GCA_904501915.1	Akkermansia	0	0	0	0	not searched	7	30.8	546	2.8e-63
+GB_GCA_904501955.1	Akkermansia	0	0	0	0	not searched	4	30.9	560	1e-70
+GB_GCA_904501975.1	Akkermansia	0	0	0	0	not searched	4	30.2	556	9.4e-66
+GB_GCA_904502165.1	Akkermansia	0	0	0	0	not searched	6	35.1	450	5.7e-59
+GB_GCA_905200945.1	Akkermansia	0	0	0	0	not searched	10	61.1	543	0
+GB_GCA_937885815.1	Akkermansia	0	0	0	0	not searched	4	33.0	539	4.7e-79
+GB_GCA_937893015.1	Akkermansia	0	0	0	0	not searched	3	31.8	362	1.9e-44
+GB_GCA_937901085.1	Akkermansia	0	0	0	0	not searched	5	33.3	465	7.6e-57
+GB_GCA_937905985.1	Akkermansia	0	0	0	0	not searched	4	32.2	382	2.2e-46
+GB_GCA_945947905.1	Akkermansia	0	0	0	0	not searched	4	30.4	563	4.5e-75
+GB_GCA_947039485.1	Akkermansia	0	0	0	0	not searched	4	46.2	546	3.1e-154
+GB_GCA_947585525.1	Akkermansia	0	0	0	0	not searched	1	28.3	244	1.7e-21
+GB_GCA_947588735.1	Akkermansia	0	0	0	0	not searched	3	26.8	362	9.4e-24
+GB_GCA_947601655.1	Akkermansia	0	0	0	0	not searched	3	29.1	247	4.3e-25
+GB_GCA_947624205.1	Akkermansia	0	0	0	0	not searched	4	30.6	255	5e-24
+GB_GCA_947624785.1	Akkermansia	0	0	0	0	not searched	13	61.3	543	0
+GB_GCA_947626545.1	Akkermansia	0	0	0	0	not searched	2	30.4	247	3.7e-24
+GB_GCA_947626635.1	Akkermansia	0	0	0	0	not searched	2	27.5	244	1.9e-20
+GB_GCA_947628035.1	Akkermansia	0	0	0	0	not searched	2	28.6	248	9.3e-23
+GB_GCA_947630815.1	Akkermansia	0	0	0	0	not searched	1	22.8	447	8.1e-17
+GB_GCA_947632055.1	Akkermansia	0	0	0	0	not searched	3	30.4	247	1e-24
+RS_GCF_000020225.1	Akkermansia	0	0	0	0	not searched	11	62.1	546	0
+RS_GCF_001683795.1	Akkermansia	0	0	0	0	not searched	16	52.5	537	0
+RS_GCF_002884975.1	Akkermansia	0	0	0	0	not searched	12	61.8	536	0
+RS_GCF_029854705.2	Akkermansia	0	0	0	0	not searched	11	35.2	562	2.9e-88
+RS_GCF_030848305.1	Akkermansia	0	0	0	0	not searched	10	52.0	546	5.9e-177
+RS_GCF_036417355.1	Akkermansia	0	0	0	0	not searched	13	62.8	538	0
+RS_GCF_040616545.1	Akkermansia	0	0	0	0	not searched	11	62.8	529	0
+STP248.12601_R.bin.115	Akkermansia	0	0	0	0	not searched	8	46.8	526	2.1e-151
+STP248.12601_R.bin.59	Akkermansia	0	0	0	0	not searched	6	37.4	484	2.9e-87
+STP294.12602_R.bin.124	Akkermansia	0	0	0	0	not searched	8	34.5	484	9.7e-76
+STP572.12604_R.bin.69	Akkermansia	0	0	0	0	not searched	3	66.1	174	2e-72
+UHM1073.41096_R.bin.29	Akkermansia	0	0	0	0	not searched	9	34.3	484	3.3e-75
+UHM1080.23066_R.bin.78	Akkermansia	0	0	0	0	not searched	16	53.2	538	0
+UHM1080.41097_R.bin.23	Akkermansia	0	0	0	0	not searched	8	34.3	484	2.9e-75
+UHM1088.23067_R.bin.125	Akkermansia	0	0	0	0	not searched	9	34.3	484	2.9e-75
+UHM1110.23068_R.bin.209	Akkermansia	0	0	0	0	not searched	8	52.2	550	0
+UHM1110.41099_R.bin.126	Akkermansia	0	0	0	0	not searched	8	52.2	550	0
+UHM1210.23070_R.bin.39	Akkermansia	0	0	0	0	not searched	6	32.5	566	1.5e-68
+UHM1210.41100_R.bin.160	Akkermansia	0	0	0	0	not searched	5	32.5	566	1.5e-68
+UHM1225.23071_R.bin.67	Akkermansia	0	0	0	0	not searched	7	32.5	566	3e-68
+UHM1225.41101_R.bin.117	Akkermansia	0	0	0	0	not searched	7	32.5	566	3e-68
+UHM1228.23072_R.bin.109	Akkermansia	0	0	0	0	not searched	7	35.3	459	9.3e-75
+UHM1228.23072_R.bin.119	Akkermansia	0	0	0	0	not searched	6	32.0	565	6.4e-69
+UHM1228.41102_R.bin.103	Akkermansia	0	0	0	0	not searched	7	32.0	565	9.5e-69
+UHM1327.23073_R.bin.104	Akkermansia	0	0	0	0	not searched	9	36.1	487	4.2e-84
+UHM1327.41103_R.bin.13	Akkermansia	0	0	0	0	not searched	9	36.1	487	2.9e-84
+UHM245.23042_R.bin.54	Akkermansia	0	0	0	0	not searched	15	53.2	538	0
+UHM298.41072_R.bin.118	Akkermansia	0	0	0	0	not searched	7	45.5	523	4.9e-144
+UHM467.41073_R.bin.119	Akkermansia	0	0	0	0	not searched	4	34.8	541	4.9e-85
+UHM467.41073_R.bin.88	Akkermansia	0	0	0	0	not searched	10	33.7	552	3.6e-76
+UHM967.23060_R.bin.96	Akkermansia	0	0	0	0	not searched	7	33.1	553	3.6e-77
+UHM969.23061_R.bin.162	Akkermansia	0	0	0	0	not searched	10	44.2	552	2e-141
+UHM969.23061_R.bin.5	Akkermansia	0	0	0	0	not searched	15	53.5	538	0
+UHM973.23044_R.bin.60	Akkermansia	0	0	0	0	not searched	8	46.8	526	2.1e-151
+UHM975.23062_R.bin.26	Akkermansia	0	0	0	0	not searched	9	33.3	553	1.8e-77
+UHM979.23045_R.bin.184	Akkermansia	0	0	0	0	not searched	9	33.1	553	3.6e-77
+UHM979.41089_R.bin.124	Akkermansia	0	0	0	0	not searched	9	33.1	553	3.6e-77
+UHM989.23064_R.bin.153	Akkermansia	0	0	0	0	not searched	10	44.2	552	1.9e-141
+UHM989.41093_R.bin.92	Akkermansia	0	0	0	0	not searched	10	44.2	552	1.9e-141
+UHM993.23065_R.bin.161	Akkermansia	0	0	0	0	not searched	8	34.3	484	4.8e-75
+UHM993.41094_R.bin.52	Akkermansia	0	0	0	0	not searched	8	34.3	484	4.8e-75
+EHM034674	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.7	524	5.5e-161
+EHM034692	Amphibiicola	not searched	not searched	not searched	not searched	0	14	48.9	524	3.7e-160
+EHM034720	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.4	458	2.8e-72
+EHM034774	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.7	524	9.3e-161
+EHM034802	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.5	526	2.6e-159
+EHM034849	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	4.2e-73
+EHM035134	Amphibiicola	not searched	not searched	not searched	not searched	0	10	52.2	416	1.5e-150
+EHM035176	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.4	458	2.7e-72
+EHM035240	Amphibiicola	not searched	not searched	not searched	not searched	0	10	38.6	430	1.2e-77
+EHM047764	Amphibiicola	not searched	not searched	not searched	not searched	0	3	32.9	316	1e-42
+EHM047778	Amphibiicola	not searched	not searched	not searched	not searched	0	13	48.9	524	3.3e-160
+EHM047810	Amphibiicola	not searched	not searched	not searched	not searched	0	14	48.9	524	3.2e-160
+EHM047852	Amphibiicola	not searched	not searched	not searched	not searched	0	8	48.3	524	4.4e-168
+EHM047896	Amphibiicola	not searched	not searched	not searched	not searched	0	6	42.0	188	2e-40
+EHM047944	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	1.5e-72
+EHM047953	Amphibiicola	not searched	not searched	not searched	not searched	0	11	37.7	459	4.1e-79
+EHM047981	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.8	458	1.3e-73
+EHM048000	Amphibiicola	not searched	not searched	not searched	not searched	0	12	48.9	524	3.6e-160
+EHM058340	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.7	524	3.3e-161
+EHM058357	Amphibiicola	not searched	not searched	not searched	not searched	0	2	24.6	524	5.7e-13
+EHM058453	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.7	524	9.3e-161
+EHM058641	Amphibiicola	not searched	not searched	not searched	not searched	0	9	48.5	524	3.8e-160
+EHM058669	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.7	524	6.6e-161
+EHM058709	Amphibiicola	not searched	not searched	not searched	not searched	0	9	48.7	524	8.7e-161
+EHM058794	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.5	526	1.6e-159
+EHM058879	Amphibiicola	not searched	not searched	not searched	not searched	0	12	49.3	357	5e-103
+EHM058900	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.5	526	2.6e-159
+EHM058980	Amphibiicola	not searched	not searched	not searched	not searched	0	11	47.9	288	4.3e-87
+EHM059008	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.7	524	4.8e-161
+EHM059064	Amphibiicola	not searched	not searched	not searched	not searched	0	4	30.2	308	5.9e-38
+EHM059216	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.5	524	4e-160
+EHM059230	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.3	524	1.5e-157
+EHM059280	Amphibiicola	not searched	not searched	not searched	not searched	0	13	48.9	524	3.7e-160
+EHM059333	Amphibiicola	not searched	not searched	not searched	not searched	0	11	47.6	550	7.9e-156
+EHM059360	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.5	524	1.3e-161
+EHM059405	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	4.3e-73
+EHM059433	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.7	524	9.3e-161
+EHM059625	Amphibiicola	not searched	not searched	not searched	not searched	0	9	48.9	524	1.1e-167
+EHM059649	Amphibiicola	not searched	not searched	not searched	not searched	0	3	33.6	458	8.6e-73
+EHM059669	Amphibiicola	not searched	not searched	not searched	not searched	0	12	48.3	524	3e-160
+EHM059794	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.8	458	1.4e-73
+EHM059885	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.8	458	1.3e-73
+EHM059937	Amphibiicola	not searched	not searched	not searched	not searched	0	9	46.1	456	9.8e-127
+EHM059951	Amphibiicola	not searched	not searched	not searched	not searched	0	12	48.5	526	2.7e-159
+EHM059967	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	1.5e-72
+EHM060011	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	1.5e-72
+EHM060058	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	1.5e-72
+EHM060080	Amphibiicola	not searched	not searched	not searched	not searched	0	13	48.3	524	1.4e-157
+EHM060141	Amphibiicola	not searched	not searched	not searched	not searched	0	16	48.9	524	5.6e-173
+EHM062140	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.6	458	1.5e-72
+EHM062335	Amphibiicola	not searched	not searched	not searched	not searched	0	5	33.8	458	1.4e-73
+STP248.12601_R.bin.118	Amphibiicola	not searched	not searched	not searched	not searched	0	10	51.9	543	2.2e-177
+UHM1073.23039_R.bin.125	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.7	524	1.2e-158
+UHM1073.41096_R.bin.3	Amphibiicola	not searched	not searched	not searched	not searched	0	9	48.7	524	1.2e-158
+UHM1080.23066_R.bin.163	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.3	524	3.6e-158
+UHM1080.41097_R.bin.147	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.3	524	3.5e-158
+UHM1088.23067_R.bin.120	Amphibiicola	not searched	not searched	not searched	not searched	0	12	52.1	537	0
+UHM1088.23067_R.bin.32	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.7	524	1.2e-158
+UHM1088.23067_R.bin.54	Amphibiicola	not searched	not searched	not searched	not searched	0	6	53.2	523	0
+UHM1171.23069_R.bin.59	Amphibiicola	not searched	not searched	not searched	not searched	0	10	47.0	543	2.7e-155
+UHM1171.41104_R.bin.105	Amphibiicola	not searched	not searched	not searched	not searched	0	10	47.0	543	2.7e-155
+UHM1210.23070_R.bin.101	Amphibiicola	not searched	not searched	not searched	not searched	0	8	100.0	544	0
+UHM1210.23070_R.bin.42	Amphibiicola	not searched	not searched	not searched	not searched	0	8	47.8	523	4.6e-155
+UHM1210.41100_R.bin.142	Amphibiicola	not searched	not searched	not searched	not searched	0	8	100.0	544	0
+UHM1210.41100_R.bin.82	Amphibiicola	not searched	not searched	not searched	not searched	0	8	47.8	523	4.6e-155
+UHM1228.23072_R.bin.121	Amphibiicola	not searched	not searched	not searched	not searched	0	9	48.0	523	6e-155
+UHM1228.23072_R.bin.133	Amphibiicola	not searched	not searched	not searched	not searched	0	7	99.4	544	0
+UHM1228.41102_R.bin.214	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.0	523	3.2e-155
+UHM1228.41102_R.bin.234	Amphibiicola	not searched	not searched	not searched	not searched	0	7	99.4	544	0
+UHM1327.23073_R.bin.116	Amphibiicola	not searched	not searched	not searched	not searched	0	7	49.0	524	4.1e-159
+UHM1327.23073_R.bin.92	Amphibiicola	not searched	not searched	not searched	not searched	0	8	88.2	544	0
+UHM1327.41103_R.bin.200	Amphibiicola	not searched	not searched	not searched	not searched	0	7	49.0	524	4e-159
+UHM1327.41103_R.bin.48	Amphibiicola	not searched	not searched	not searched	not searched	0	8	88.2	544	0
+UHM298.41072_R.bin.71	Amphibiicola	not searched	not searched	not searched	not searched	0	9	47.8	523	8.5e-156
+UHM298.41072_R.bin.90	Amphibiicola	not searched	not searched	not searched	not searched	0	8	86.8	544	0
+UHM905.23056_R.bin.2	Amphibiicola	not searched	not searched	not searched	not searched	0	12	49.0	543	5.2e-152
+UHM967.23060_R.bin.185	Amphibiicola	not searched	not searched	not searched	not searched	0	10	49.0	524	1.4e-159
+UHM967.23060_R.bin.25	Amphibiicola	not searched	not searched	not searched	not searched	0	6	51.8	523	8.1e-179
+UHM969.23061_R.bin.75	Amphibiicola	not searched	not searched	not searched	not searched	0	11	49.1	527	2.9e-153
+UHM973.23044_R.bin.53	Amphibiicola	not searched	not searched	not searched	not searched	0	8	34.4	564	1e-83
+UHM975.23062_R.bin.127	Amphibiicola	not searched	not searched	not searched	not searched	0	6	51.6	523	5.1e-179
+UHM975.23062_R.bin.227	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.5	524	5.1e-159
+UHM978.41088_R.bin.167	Amphibiicola	not searched	not searched	not searched	not searched	0	8	51.6	523	1.5e-178
+UHM978.41088_R.bin.48	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.5	524	5.1e-159
+UHM979.23045_R.bin.163	Amphibiicola	not searched	not searched	not searched	not searched	0	12	49.1	527	1e-152
+UHM979.23045_R.bin.164	Amphibiicola	not searched	not searched	not searched	not searched	0	6	51.6	523	1.6e-178
+UHM979.41089_R.bin.103	Amphibiicola	not searched	not searched	not searched	not searched	0	6	51.6	523	0
+UHM979.41089_R.bin.108	Amphibiicola	not searched	not searched	not searched	not searched	0	12	49.1	527	1e-152
+UHM982.23046_R.bin.5	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.3	524	3.3e-158
+UHM982.41090_R.bin.126	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.3	524	3.6e-158
+UHM984.23047_R.bin.124	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.5	524	2.3e-158
+UHM984.23047_R.bin.181	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.3	528	8.4e-153
+UHM984.41091_R.bin.113	Amphibiicola	not searched	not searched	not searched	not searched	0	12	48.3	528	8.2e-153
+UHM984.41091_R.bin.130	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.5	524	2.3e-158
+UHM989.23064_R.bin.100	Amphibiicola	not searched	not searched	not searched	not searched	0	12	52.1	537	0
+UHM989.23064_R.bin.194	Amphibiicola	not searched	not searched	not searched	not searched	0	11	47.2	549	2.7e-152
+UHM989.23064_R.bin.223	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.3	524	1.3e-158
+UHM989.23064_R.bin.46	Amphibiicola	not searched	not searched	not searched	not searched	0	6	51.6	523	1.5e-178
+UHM989.41093_R.bin.4	Amphibiicola	not searched	not searched	not searched	not searched	0	11	52.1	537	0
+UHM989.41093_R.bin.78	Amphibiicola	not searched	not searched	not searched	not searched	0	11	48.3	524	1.2e-158
+UHM989.41093_R.bin.9	Amphibiicola	not searched	not searched	not searched	not searched	0	6	51.6	523	1.6e-178
+UHM993.23065_R.bin.137	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.3	524	3.6e-158
+UHM993.23065_R.bin.40	Amphibiicola	not searched	not searched	not searched	not searched	0	11	52.1	537	0
+UHM993.41094_R.bin.28	Amphibiicola	not searched	not searched	not searched	not searched	0	11	52.1	537	0
+UHM993.41094_R.bin.6	Amphibiicola	not searched	not searched	not searched	not searched	0	10	48.3	524	3.5e-158

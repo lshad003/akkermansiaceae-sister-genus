@@ -1,0 +1,67 @@
+animal_id	dataset	host_species	host_order	diet	host_animal_type	host_class	captivity_status	n_Amphibiicola_genomes	sample_id	genomes	country	state_or_region	county	locality_source
+ERS22453889	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	2	AJP69	EHM047944;EHM047953	Spain	NA	NA	ENA sample metadata
+ERS22453891	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP49	EHM047810	Spain	NA	NA	ENA sample metadata
+ERS22453892	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP38	EHM047778	Spain	NA	NA	ENA sample metadata
+ERS22453895	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP60	EHM059937	Spain	NA	NA	ENA sample metadata
+ERS22453896	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	2	AJP41	EHM059625;EHM059649	Spain	NA	NA	ENA sample metadata
+ERS22453898	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP56	EHM047764	Spain	NA	NA	ENA sample metadata
+ERS22453900	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	2	AJP40	EHM059951;EHM059967	Spain	NA	NA	ENA sample metadata
+ERS22453901	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP64	EHM059794	Spain	NA	NA	ENA sample metadata
+ERS22453904	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP63	EHM062335	Spain	NA	NA	ENA sample metadata
+ERS22455844	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP59	EHM059669	Spain	NA	NA	ENA sample metadata
+ERS22455845	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP61	EHM060011	Spain	NA	NA	ENA sample metadata
+ERS22455847	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP67	EHM060141	Spain	NA	NA	ENA sample metadata
+ERS22455849	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	2	AJP42	EHM060058;EHM060080	Spain	NA	NA	ENA sample metadata
+ERS22455850	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP44	EHM059885	Spain	NA	NA	ENA sample metadata
+ERS22455854	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP43	EHM062140	Spain	NA	NA	ENA sample metadata
+ERS22455855	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	2	AJP48	EHM047981;EHM048000	Spain	NA	NA	ENA sample metadata
+ERS22455856	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP47	EHM047852	Spain	NA	NA	ENA sample metadata
+ERS22455857	EHI	Calotriton asper	Caudata	NA	Salamander	amphibian	wild	1	AJP55	EHM047896	Spain	NA	NA	ENA sample metadata
+ERS22455865	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAO95	EHM034849	Spain	NA	NA	ENA sample metadata
+ERS22455870	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAP80	EHM034674	Spain	NA	NA	ENA sample metadata
+ERS22455871	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO48	EHM058641	Spain	NA	NA	ENA sample metadata
+ERS22455875	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO98	EHM058900	Spain	NA	NA	ENA sample metadata
+ERS22455877	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO37	EHM058709	Spain	NA	NA	ENA sample metadata
+ERS22455919	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO11	EHM059280	Spain	NA	NA	ENA sample metadata
+ERS22455926	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO39	EHM059405	Spain	NA	NA	ENA sample metadata
+ERS22455938	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGP43	EHM059360	Spain	NA	NA	ENA sample metadata
+ERS22455942	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO24	EHM059230	Spain	NA	NA	ENA sample metadata
+ERS22455945	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO22	EHM058980	Spain	NA	NA	ENA sample metadata
+ERS22455953	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO88	EHM059433	Spain	NA	NA	ENA sample metadata
+ERS22455957	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO81	EHM035134	Spain	NA	NA	ENA sample metadata
+ERS22455958	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO89	EHM059333	Spain	NA	NA	ENA sample metadata
+ERS22455981	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGP08	EHM058669	Spain	NA	NA	ENA sample metadata
+ERS22456003	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAP06	EHM034774	Spain	NA	NA	ENA sample metadata
+ERS22557241	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAQ19	EHM035176	Spain	NA	NA	ENA sample metadata
+ERS22557275	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGP24	EHM058879	Spain	NA	NA	ENA sample metadata
+ERS22557283	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO36	EHM059008	Spain	NA	NA	ENA sample metadata
+ERS22557286	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGP62	EHM059064	Spain	NA	NA	ENA sample metadata
+ERS22557293	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO38	EHM058453	Spain	NA	NA	ENA sample metadata
+ERS22557296	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO45	EHM059216	Spain	NA	NA	ENA sample metadata
+ERS22557297	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAQ15	EHM034802	Spain	NA	NA	ENA sample metadata
+ERS22557308	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO32	EHM058794	Spain	NA	NA	ENA sample metadata
+ERS22557309	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAQ17	EHM034720	Spain	NA	NA	ENA sample metadata
+ERS22557400	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGP25	EHM058357	Spain	NA	NA	ENA sample metadata
+ERS22557403	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAO82	EHM035240	Spain	NA	NA	ENA sample metadata
+ERS22557404	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AGO21	EHM058340	Spain	NA	NA	ENA sample metadata
+ERS22557409	EHI	Lissotriton helveticus	Caudata	NA	Salamander	amphibian	wild	1	AAP46	EHM034692	Spain	NA	NA	ENA sample metadata
+STP248	This study	Ambystoma jeffersonianum	Caudata	Insectivore	Salamander	amphibian	wild	1	STP248.12601	STP248.12601_R.bin.118	USA	OH	Hancock	Sampling records (this study)
+UHM1073	This study	Lithobates clamitans	Anura	Carnivore	Frog	amphibian	wild	2	UHM1073.23039;UHM1073.41096	UHM1073.23039_R.bin.125;UHM1073.41096_R.bin.3	USA	TN	Obion	Sampling records (this study)
+UHM1080	This study	Lithobates clamitans	Anura	Carnivore	Frog	amphibian	wild	2	UHM1080.23066;UHM1080.41097	UHM1080.23066_R.bin.163;UHM1080.41097_R.bin.147	USA	TN	Obion	Sampling records (this study)
+UHM1088	This study	Lithobates clamitans	Anura	Carnivore	Frog	amphibian	wild	3	UHM1088.23067	UHM1088.23067_R.bin.120;UHM1088.23067_R.bin.32;UHM1088.23067_R.bin.54	USA	TN	Obion	Sampling records (this study)
+UHM1171	This study	Pseudotriton ruber	Caudata	Insectivore	Salamander	amphibian	wild	2	UHM1171.23069;UHM1171.41104	UHM1171.23069_R.bin.59;UHM1171.41104_R.bin.105	USA	TN	Coffee	Sampling records (this study)
+UHM1210	This study	Plethodon metcalfi	Caudata	Insectivore	Salamander	amphibian	wild	4	UHM1210.23070;UHM1210.41100	UHM1210.23070_R.bin.101;UHM1210.23070_R.bin.42;UHM1210.41100_R.bin.142;UHM1210.41100_R.bin.82	USA	NC	Haywood	Sampling records (this study)
+UHM1228	This study	Plethodon metcalfi	Caudata	Insectivore	Salamander	amphibian	wild	4	UHM1228.23072;UHM1228.41102	UHM1228.23072_R.bin.121;UHM1228.23072_R.bin.133;UHM1228.41102_R.bin.214;UHM1228.41102_R.bin.234	USA	NC	Haywood	Sampling records (this study)
+UHM1327	This study	Desmognathus quadramaculatus	Caudata	Insectivore	Salamander	amphibian	wild	4	UHM1327.23073;UHM1327.41103	UHM1327.23073_R.bin.116;UHM1327.23073_R.bin.92;UHM1327.41103_R.bin.200;UHM1327.41103_R.bin.48	USA	NC	Haywood	Sampling records (this study)
+UHM298	This study	Desmognathus fuscus	Caudata	Insectivore	Salamander	amphibian	wild	2	UHM298.41072	UHM298.41072_R.bin.71;UHM298.41072_R.bin.90	USA	TN	Morgan	Sampling records (this study)
+UHM905	This study	Pseudotriton ruber	Caudata	Insectivore	Salamander	amphibian	captive	1	UHM905.23056	UHM905.23056_R.bin.2	USA	TN	Knox	Sampling records (this study); Knoxville Zoo, location of the zoo
+UHM967	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	2	UHM967.23060	UHM967.23060_R.bin.185;UHM967.23060_R.bin.25	USA	TN	Obion	Sampling records (this study)
+UHM969	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	1	UHM969.23061	UHM969.23061_R.bin.75	USA	TN	Obion	Sampling records (this study)
+UHM973	This study	Ambystoma texanum	Caudata	Insectivore	Salamander	amphibian	wild	1	UHM973.23044	UHM973.23044_R.bin.53	USA	TN	Obion	Sampling records (this study)
+UHM975	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	2	UHM975.23062	UHM975.23062_R.bin.127;UHM975.23062_R.bin.227	USA	TN	Obion	Sampling records (this study)
+UHM978	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	2	UHM978.41088	UHM978.41088_R.bin.167;UHM978.41088_R.bin.48	USA	TN	Obion	Sampling records (this study)
+UHM979	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	4	UHM979.23045;UHM979.41089	UHM979.23045_R.bin.163;UHM979.23045_R.bin.164;UHM979.41089_R.bin.103;UHM979.41089_R.bin.108	USA	TN	Obion	Sampling records (this study)
+UHM982	This study	Lithobates clamitans	Anura	Carnivore	Frog	amphibian	wild	2	UHM982.23046;UHM982.41090	UHM982.23046_R.bin.5;UHM982.41090_R.bin.126	USA	TN	Obion	Sampling records (this study)
+UHM984	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	4	UHM984.23047;UHM984.41091	UHM984.23047_R.bin.124;UHM984.23047_R.bin.181;UHM984.41091_R.bin.113;UHM984.41091_R.bin.130	USA	TN	Obion	Sampling records (this study)
+UHM989	This study	Lithobates sphenocephalus	Anura	Insectivore	Frog	amphibian	wild	7	UHM989.23064;UHM989.41093	UHM989.23064_R.bin.100;UHM989.23064_R.bin.194;UHM989.23064_R.bin.223;UHM989.23064_R.bin.46;UHM989.41093_R.bin.4;UHM989.41093_R.bin.78;UHM989.41093_R.bin.9	USA	TN	Obion	Sampling records (this study)
+UHM993	This study	Lithobates clamitans	Anura	Carnivore	Frog	amphibian	wild	4	UHM993.23065;UHM993.41094	UHM993.23065_R.bin.137;UHM993.23065_R.bin.40;UHM993.41094_R.bin.28;UHM993.41094_R.bin.6	USA	TN	Obion	Sampling records (this study)

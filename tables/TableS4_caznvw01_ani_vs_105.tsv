@@ -1,0 +1,106 @@
+genome	species_cluster	source	ANI_percent	aligned_fraction_of_Amphibiicola_genome_percent	aligned_fraction_of_CAZNVW01_percent	note
+UHM1088.23067_R.bin.54	C299	this study	83.33	14.01	13.79	reported
+UHM967.23060_R.bin.25	C292	this study	82.91	12.03	12.23	reported
+UHM989.23064_R.bin.46	C292	this study	82.80	12.22	12.32	reported
+UHM989.41093_R.bin.9	C292	this study	82.72	12.77	12.35	reported
+UHM975.23062_R.bin.127	C292	this study	82.71	12.34	11.30	reported
+UHM979.23045_R.bin.164	C292	this study	82.38	11.72	11.16	reported
+UHM979.41089_R.bin.103	C292	this study	82.33	9.81	9.31	reported
+UHM978.41088_R.bin.167	C292	this study	82.26	8.95	7.91	reported
+EHM034720	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM034849	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM035176	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM047764	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM047896	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM047944	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM047981	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM058357	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM059064	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM059405	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM059649	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM059794	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM059885	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM059967	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM060011	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM060058	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM062140	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM062335	C286	EHI	NA	NA	NA	below skani reporting threshold
+EHM034692	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM034802	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM047778	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM047810	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM047852	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM047953	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM048000	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM058794	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM058900	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM059230	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM059280	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM059625	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM059669	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM059951	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM060080	C287	EHI	NA	NA	NA	below skani reporting threshold
+EHM060141	C287	EHI	NA	NA	NA	below skani reporting threshold
+UHM1073.23039_R.bin.125	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM1073.41096_R.bin.3	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM1080.23066_R.bin.163	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM1080.41097_R.bin.147	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM1088.23067_R.bin.32	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM967.23060_R.bin.185	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM975.23062_R.bin.227	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM978.41088_R.bin.48	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM982.23046_R.bin.5	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM982.41090_R.bin.126	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM984.23047_R.bin.124	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM984.41091_R.bin.130	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM989.23064_R.bin.223	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM989.41093_R.bin.78	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM993.23065_R.bin.137	C288	this study	NA	NA	NA	below skani reporting threshold
+UHM993.41094_R.bin.6	C288	this study	NA	NA	NA	below skani reporting threshold
+EHM034674	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM034774	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM035134	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM035240	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058340	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058453	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058641	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058669	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058709	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058879	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM058980	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM059008	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM059216	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM059360	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM059433	C289	EHI	NA	NA	NA	below skani reporting threshold
+EHM059937	C290	EHI	NA	NA	NA	below skani reporting threshold
+UHM969.23061_R.bin.75	C290	this study	NA	NA	NA	below skani reporting threshold
+UHM979.23045_R.bin.163	C290	this study	NA	NA	NA	below skani reporting threshold
+UHM979.41089_R.bin.108	C290	this study	NA	NA	NA	below skani reporting threshold
+UHM984.23047_R.bin.181	C290	this study	NA	NA	NA	below skani reporting threshold
+UHM984.41091_R.bin.113	C290	this study	NA	NA	NA	below skani reporting threshold
+UHM989.23064_R.bin.194	C290	this study	NA	NA	NA	below skani reporting threshold
+UHM1171.23069_R.bin.59	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM1171.41104_R.bin.105	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM1210.23070_R.bin.42	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM1210.41100_R.bin.82	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM1228.23072_R.bin.121	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM1228.41102_R.bin.214	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM298.41072_R.bin.71	C291	this study	NA	NA	NA	below skani reporting threshold
+UHM1088.23067_R.bin.120	C293	this study	NA	NA	NA	below skani reporting threshold
+UHM989.23064_R.bin.100	C293	this study	NA	NA	NA	below skani reporting threshold
+UHM989.41093_R.bin.4	C293	this study	NA	NA	NA	below skani reporting threshold
+UHM993.23065_R.bin.40	C293	this study	NA	NA	NA	below skani reporting threshold
+UHM993.41094_R.bin.28	C293	this study	NA	NA	NA	below skani reporting threshold
+UHM1210.23070_R.bin.101	C294	this study	NA	NA	NA	below skani reporting threshold
+UHM1210.41100_R.bin.142	C294	this study	NA	NA	NA	below skani reporting threshold
+UHM1228.23072_R.bin.133	C294	this study	NA	NA	NA	below skani reporting threshold
+UHM1228.41102_R.bin.234	C294	this study	NA	NA	NA	below skani reporting threshold
+UHM1327.23073_R.bin.116	C295	this study	NA	NA	NA	below skani reporting threshold
+UHM1327.41103_R.bin.200	C295	this study	NA	NA	NA	below skani reporting threshold
+UHM1327.23073_R.bin.92	C296	this study	NA	NA	NA	below skani reporting threshold
+UHM1327.41103_R.bin.48	C296	this study	NA	NA	NA	below skani reporting threshold
+EHM059333	C297	EHI	NA	NA	NA	below skani reporting threshold
+STP248.12601_R.bin.118	C298	this study	NA	NA	NA	below skani reporting threshold
+UHM298.41072_R.bin.90	C300	this study	NA	NA	NA	below skani reporting threshold
+UHM905.23056_R.bin.2	C301	this study	NA	NA	NA	below skani reporting threshold
+UHM973.23044_R.bin.53	C302	this study	NA	NA	NA	below skani reporting threshold

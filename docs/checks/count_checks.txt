@@ -1,0 +1,76 @@
+========================================================================
+runA_orthogroups
+  #| Arguments: results/count_paired/runA.tre results/count_paired/runA.table
+  #| Gain penalty 1.0
+  input table: 8812 rows, 43 taxon columns, max value 1
+  wagner rows: 8812   root: N01
+  parent of AkkermansiaStem: N19
+  AkkermansiaStem    parent N19                present_parent  1344  present_node  1227  gains  152  losses  269
+  orthogroups gained on AkkermansiaStem: 152 (any), 42 (only gain node)
+========================================================================
+runB_orthogroups
+  #| Arguments: results/count_paired/runB.tre results/count_paired/runB.table
+  #| Gain penalty 1.0
+  input table: 8812 rows, 60 taxon columns, max value 1
+  wagner rows: 8812   root: N01
+  parent of AkkermansiaStem: SharedGutAncestor
+  parent of SharedGutAncestor: N19
+  other child of SharedGutAncestor (Amphibiicola crown): N20
+  SharedGutAncestor  parent N19                present_parent  1358  present_node  1268  gains  153  losses  243
+  N20                parent SharedGutAncestor  present_parent  1268  present_node  1392  gains  132  losses    8
+  AkkermansiaStem    parent SharedGutAncestor  present_parent  1268  present_node  1270  gains   46  losses   44
+  orthogroups gained on AkkermansiaStem: 46 (any), 12 (only gain node)
+========================================================================
+runA_cazy
+  #| Arguments: results/count_paired/runA.tre results/count_paired/runA.cazy.table
+  #| Gain penalty 1.0
+  input table: 6 rows, 43 taxon columns, max value 1
+  wagner rows: 6   root: N01
+  parent of AkkermansiaStem: N19
+  GH16_3  AkkermansiaStem=1(par N19=0)GAIN
+  GH20    AkkermansiaStem=1(par N19=1)-
+  GH29    AkkermansiaStem=1(par N19=1)-
+  GH33    AkkermansiaStem=1(par N19=1)-
+  GH35    AkkermansiaStem=0(par N19=0)-
+  GH95    AkkermansiaStem=1(par N19=1)-
+========================================================================
+runB_cazy
+  #| Arguments: results/count_paired/runB.tre results/count_paired/runB.cazy.table
+  #| Gain penalty 1.0
+  input table: 6 rows, 60 taxon columns, max value 1
+  wagner rows: 6   root: N01
+  parent of AkkermansiaStem: SharedGutAncestor
+  parent of SharedGutAncestor: N19
+  other child of SharedGutAncestor (Amphibiicola crown): N20
+  GH16_3  SharedGutAncestor=1(par N19=0)GAIN  N20=1(par SharedGutAncestor=1)-  AkkermansiaStem=1(par SharedGutAncestor=1)-
+  GH20    SharedGutAncestor=1(par N19=1)-  N20=1(par SharedGutAncestor=1)-  AkkermansiaStem=1(par SharedGutAncestor=1)-
+  GH29    SharedGutAncestor=1(par N19=1)-  N20=1(par SharedGutAncestor=1)-  AkkermansiaStem=1(par SharedGutAncestor=1)-
+  GH33    SharedGutAncestor=1(par N19=1)-  N20=1(par SharedGutAncestor=1)-  AkkermansiaStem=1(par SharedGutAncestor=1)-
+  GH35    SharedGutAncestor=1(par N19=0)GAIN  N20=1(par SharedGutAncestor=1)-  AkkermansiaStem=1(par SharedGutAncestor=1)-
+  GH95    SharedGutAncestor=1(par N19=1)-  N20=1(par SharedGutAncestor=1)-  AkkermansiaStem=1(par SharedGutAncestor=1)-
+========================================================================
+narrow_cazy
+  #| Arguments: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/count_outgroup_breadth/narrow.tre /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/count_outgroup_breadth/narrow.table
+  #| Gain penalty 1.0
+  input table: 6 rows, 29 taxon columns, max value 1
+  wagner rows: 6   root: M01
+  parent of AkkermansiaStem: M02
+  GH16_3  AkkermansiaStem=1(par M02=1)-
+  GH20    AkkermansiaStem=1(par M02=1)-
+  GH29    AkkermansiaStem=1(par M02=0)GAIN
+  GH33    AkkermansiaStem=1(par M02=1)-
+  GH35    AkkermansiaStem=0(par M02=0)-
+  GH95    AkkermansiaStem=1(par M02=0)GAIN
+========================================================================
+broad_cazy
+  #| Arguments: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/count_outgroup_breadth/broad.tre /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/count_outgroup_breadth/broad.table
+  #| Gain penalty 1.0
+  input table: 6 rows, 43 taxon columns, max value 1
+  wagner rows: 6   root: M01
+  parent of AkkermansiaStem: M17
+  GH16_3  AkkermansiaStem=1(par M17=0)GAIN
+  GH20    AkkermansiaStem=1(par M17=1)-
+  GH29    AkkermansiaStem=1(par M17=1)-
+  GH33    AkkermansiaStem=1(par M17=1)-
+  GH35    AkkermansiaStem=0(par M17=0)-
+  GH95    AkkermansiaStem=1(par M17=1)-

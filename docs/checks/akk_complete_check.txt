@@ -1,0 +1,20 @@
+metadata file: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/data/gtdb_r226/bac120_metadata_r226.tsv
+GTDB-listed Akkermansia genomes found in the PPP search manifest: 93
+complete assembly level or single contig: 6
+  RS_GCF_040616545.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_000020225.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_026072915.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_036417355.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_030848305.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_029854705.2	Complete Genome	1	none	ISOLATE9
+the nine isolates:
+  RS_GCF_040616545.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_000020225.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_002884975.1	Contig	7	none	ISOLATE9
+  RS_GCF_026072915.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_036417355.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_001683795.1	Scaffold	43	none	ISOLATE9
+  RS_GCF_030848305.1	Complete Genome	1	none	ISOLATE9
+  RS_GCF_029854705.2	Complete Genome	1	none	ISOLATE9
+  RS_GCF_023516715.1	Contig	3	none	ISOLATE9
+isolates found: 9 of 9

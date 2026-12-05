@@ -9,11 +9,17 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 R   = "/bigdata/stajichlab/lshad003/ch3-chitin-evolution"
-W   = R + "/results/ppp_unified_d2"
+W   = R + "/results/ppp_unified_d3"
 CEN = R + "/results/gh75_census_v3/gh75_verru_census_per_genome_familyfilled_v3.tsv"
 NOV = R + "/results/novel_akk_tree/novel_size_gc.tsv"
-OUT = R + "/results/figures/Figure5_ppp_loss.pdf"
+OUT = R + "/results/figures/Figure4_ppp_loss.pdf"
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
+
+import re as _re
+def _it(name):
+    if _re.fullmatch(r"[A-Z][a-z]+(_[A-Z])?", name):
+        return "$\\it{%s}$" % name.replace("_", "\\_")
+    return name
 
 QN = {"UHM979.41089_R.bin.103_CDS_0654": "zwf",
       "UHM1210.23070_R.bin.101_CDS_0293": "gnd",
@@ -34,7 +40,7 @@ ppp, ctl = load(W + "/ppp_trio.tsv"), load(W + "/control_gh20.tsv")
 pgl, sgl = load(W + "/pgl.tsv"), load(W + "/sgl.tsv")
 
 indb = set()
-for line in open(R + "/results/ppp_unified/manifest.tsv"):
+for line in open(R + "/results/ppp_unified/manifest_v2.tsv"):
     indb.add(line.split("\t")[0].strip())
 
 with open(NOV) as f:
@@ -60,14 +66,14 @@ with open(R + "/results/ppp_unified/operon_allgenera.tsv") as f:
 
 cols = defaultdict(list)
 for g in indb:
-    if g in cand: cols["Candidate\ngenus"].append(g)
+    if g in cand: cols["Amphibiicola"].append(g)
     elif gen.get(g) == "Akkermansia": cols["Akkermansia"].append(g)
     elif fam.get(g) == "Akkermansiaceae":
         gg = gen.get(g) or "unassigned"
         if gg: cols[gg].append(g)
 
-keep = ["Candidate\ngenus", "Akkermansia"] + \
-       sorted([k for k in cols if k not in ("Candidate\ngenus", "Akkermansia")],
+keep = ["Amphibiicola", "Akkermansia"] + \
+       sorted([k for k in cols if k not in ("Amphibiicola", "Akkermansia")],
               key=lambda k: -len(cols[k]))[:6]
 rows = ["zwf", "gnd", "opcA", "SGL-family", "pgl", "zwf-opcA adjacent", "GH20 control"]
 
@@ -94,9 +100,9 @@ for j, c in enumerate(keep):
 fig, ax = plt.subplots(figsize=(11, 4.8))
 im = ax.imshow(M, cmap="Reds", vmin=0, vmax=100, aspect="auto")
 ax.set_xticks(range(len(keep)))
-ax.set_xticklabels(["%s\n(%d)" % (c.replace("\n", " "), len(cols[c])) for c in keep], fontsize=9)
+ax.set_xticklabels(["%s\n(%d)" % (_it(c.replace("\n", " ")), len(cols[c])) for c in keep], fontsize=9)
 ax.set_yticks(range(len(rows)))
-ax.set_yticklabels(rows, fontsize=10, style="italic")
+ax.set_yticklabels([_re.sub(r"\b(zwf|gnd|opcA|pgl)\b", lambda m: "$\\it{%s}$" % m.group(1), r) for r in rows], fontsize=10)
 for i in range(len(rows)):
     for j in range(len(keep)):
         ax.text(j, i, lab[j][i], ha="center", va="center", fontsize=8.5,
@@ -106,7 +112,7 @@ ja = keep.index("Akkermansia")
 ax.add_patch(plt.Rectangle((ja-0.5, -0.5), 1, len(rows), fill=False, ec="#1f4e79", lw=2.2))
 ax.axhline(4.5, color="white", lw=3)
 ax.axhline(5.5, color="white", lw=3)
-ax.set_title("Oxidative pentose phosphate pathway across Akkermansiaceae", fontsize=11)
+ax.set_title(r"Oxidative pentose phosphate pathway across $\it{Akkermansiaceae}$", fontsize=11)
 plt.colorbar(im, ax=ax, label="% genomes", fraction=0.025, pad=0.015)
 plt.tight_layout()
 for ext in ("pdf", "png"):

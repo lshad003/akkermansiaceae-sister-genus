@@ -1,0 +1,46 @@
+runA   43 taxa; cells changed by the filter: GH33 Roseibacillus_rep1_of5 1->0
+runB   60 taxa; cells changed by the filter: GH33 Roseibacillus_rep1_of5 1->0
+narrow 29 taxa; cells changed by the filter: GH33 Roseibacillus_rep1_of5 1->0
+broad  43 taxa; cells changed by the filter: GH33 Roseibacillus_rep1_of5 1->0
+runA   original table rerun reproduces the original Wagner output: yes
+runB   original table rerun reproduces the original Wagner output: yes
+narrow original table rerun reproduces the original Wagner output: yes
+broad  original table rerun reproduces the original Wagner output: yes
+
+Gain nodes per family, original (unfiltered) versus filtered. Changed node states listed.
+
+runA
+  GH16_3  same      old gains Oceaniferularep1of19,Roseibacillusrep1of new gains Oceaniferularep1of19,Roseibacillusrep1of AkkermansiaStem 1->1
+  GH20    same      old gains N06,Roseibacillusrep1of5,N14,JAXGLL01rep new gains N06,Roseibacillusrep1of5,N14,JAXGLL01rep AkkermansiaStem 1->1
+  GH29    same      old gains N03,JAPKDA01rep1of2                      new gains N03,JAPKDA01rep1of2                      AkkermansiaStem 1->1
+  GH33    CHANGED   old gains Oceaniferularep1of19,N12,N16,N18,N19     new gains Oceaniferularep1of19,N13,N16,N18,N19     AkkermansiaStem 1->1
+          node states changed: N12, Roseibacillusrep1of5
+  GH35    same      old gains Oceaniferularep1of19,SW10rep1of33,Halofe new gains Oceaniferularep1of19,SW10rep1of33,Halofe AkkermansiaStem 0->0
+  GH95    same      old gains N04,JAPKDA01rep1of2,Luteolibacterrep1of1 new gains N04,JAPKDA01rep1of2,Luteolibacterrep1of1 AkkermansiaStem 1->1
+
+runB
+  GH16_3  same      old gains Oceaniferularep1of19,Roseibacillusrep1of new gains Oceaniferularep1of19,Roseibacillusrep1of SharedGutAncestor 1->1 AkkermansiaStem 1->1
+  GH20    same      old gains N06,Roseibacillusrep1of5,N14,JAXGLL01rep new gains N06,Roseibacillusrep1of5,N14,JAXGLL01rep SharedGutAncestor 1->1 AkkermansiaStem 1->1
+  GH29    same      old gains N03,JAPKDA01rep1of2                      new gains N03,JAPKDA01rep1of2                      SharedGutAncestor 1->1 AkkermansiaStem 1->1
+  GH33    CHANGED   old gains Oceaniferularep1of19,N12,N16,N18,N19     new gains Oceaniferularep1of19,N13,N16,N18,N19     SharedGutAncestor 1->1 AkkermansiaStem 1->1
+          node states changed: N12, Roseibacillusrep1of5
+  GH35    same      old gains Oceaniferularep1of19,SW10rep1of33,Halofe new gains Oceaniferularep1of19,SW10rep1of33,Halofe SharedGutAncestor 1->1 AkkermansiaStem 1->1
+  GH95    same      old gains N04,JAPKDA01rep1of2,Luteolibacterrep1of1 new gains N04,JAPKDA01rep1of2,Luteolibacterrep1of1 SharedGutAncestor 1->1 AkkermansiaStem 1->1
+
+narrow
+  GH16_3  same      old gains M02                                      new gains M02                                      AkkermansiaStem 1->1
+  GH20    same      old gains ROOT                                     new gains ROOT                                     AkkermansiaStem 1->1
+  GH29    same      old gains Haloferularep1of27,AkkermansiaStem       new gains Haloferularep1of27,AkkermansiaStem       AkkermansiaStem 1->1
+  GH33    CHANGED   old gains M02                                      new gains M04,AkkermansiaStem                      AkkermansiaStem 1->1
+          node states changed: Gains, M02, M03, Roseibacillusrep1of5
+  GH35    same      old gains Haloferularep1of27,Luteolibacterrep1of14 new gains Haloferularep1of27,Luteolibacterrep1of14 AkkermansiaStem 0->0
+  GH95    same      old gains Haloferularep1of27,Luteolibacterrep1of14 new gains Haloferularep1of27,Luteolibacterrep1of14 AkkermansiaStem 1->1
+
+broad
+  GH16_3  same      old gains Oceaniferularep1of19,Roseibacillusrep1of new gains Oceaniferularep1of19,Roseibacillusrep1of AkkermansiaStem 1->1
+  GH20    same      old gains ROOT                                     new gains ROOT                                     AkkermansiaStem 1->1
+  GH29    same      old gains M02,JAPKDA01rep1of2                      new gains M02,JAPKDA01rep1of2                      AkkermansiaStem 1->1
+  GH33    CHANGED   old gains Oceaniferularep1of19,M09,M13,M15,M17     new gains Oceaniferularep1of19,M10,M13,M15,M17     AkkermansiaStem 1->1
+          node states changed: M09, Roseibacillusrep1of5
+  GH35    same      old gains Oceaniferularep1of19,SW10rep1of33,Halofe new gains Oceaniferularep1of19,SW10rep1of33,Halofe AkkermansiaStem 0->0
+  GH95    same      old gains M02,JAPKDA01rep1of2,Luteolibacterrep1of1 new gains M02,JAPKDA01rep1of2,Luteolibacterrep1of1 AkkermansiaStem 1->1

@@ -1,0 +1,278 @@
+sample	host_order	host_family	host_taxon	wild_or_captive	sample_type	state	county	ecoregion_III	collection_date	read_depth	Amphibiicola_reads	relative_abundance_percent	genome_animal
+UHM298-20600	Caudata	Plethodontidae	Desmognathus fuscus	wild	fecal	TN	Morgan	Southwestern Appalachians	2022-05-14	33634	14434	42.915	yes
+UHM981-20539	Caudata	Ambystomatidae	Ambystoma texanum	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	26559	6739	25.374	no
+UHM276-20586	Caudata	Plethodontidae	Eurycea cirrigera	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-13	26003	6575	25.286	no
+UHM1104-20790	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	9720	2194	22.572	no
+STP609	Caudata	Plethodontidae	Hemidactylium scutatum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	107583	23886	22.202	no
+UHM162-20560	Caudata	Plethodontidae	Desmognathus fuscus	wild	fecal	TN	Cheatham	Interior Plateau	2022-05-09	26154	5156	19.714	no
+UHM1341-20602	Caudata	Plethodontidae	Eurycea wilderae	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	37229	7278	19.549	no
+UHM1328-20572	Caudata	Plethodontidae	Eurycea wilderae	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	28358	4981	17.565	no
+UHM1260-20596	Caudata	Plethodontidae	Desmognathus aeneus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	25029	4128	16.493	no
+UHM1248-20575	Caudata	Plethodontidae	Desmognathus wrighti	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	30088	4444	14.770	no
+UHM1638-34711	Caudata	Ambystomatidae	Ambystoma texanum	wild	fecal	TN	Coffee	Interior Plateau	2024-02-22	19358	2834	14.640	no
+STP245	Caudata	Ambystomatidae	Ambystoma jeffersonianum	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-03	22215	3133	14.103	no
+STP753	Caudata	Plethodontidae	Eurycea bislineata	wild	fecal	TN	Hardin	Southeastern Plains	2015-09-24	941767	118569	12.590	no
+UHM1319-20561	Caudata	Plethodontidae	Plethodon serratus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	26619	3249	12.206	no
+UHM1380-20580	Caudata	Plethodontidae	Desmognathus ocoee	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	25441	2824	11.100	no
+UHM1403-20760	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	17289	1812	10.481	no
+STP250	Caudata	Ambystomatidae	Ambystoma jeffersonianum	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-03	22080	2105	9.534	no
+UHM2205-35994	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-30	24217	2053	8.478	no
+STP755	Caudata	Plethodontidae	Plethodon mississippi	wild	fecal	TN	Hardin	Southeastern Plains	2015-09-24	169	14	8.284	no
+UHM1399-20756	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	20524	1690	8.234	no
+UHM1401-20758	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	12954	1031	7.959	no
+UHM1452-38111	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2023-11-09	45306	3542	7.818	no
+STP603	Caudata	Plethodontidae	Desmognathus brimleyorum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	49183	3774	7.673	no
+UHM267-20400	Caudata	Plethodontidae	Eurycea cirrigera	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-13	27160	2016	7.423	no
+UHM414-20583	Caudata	Plethodontidae	Desmognathus adatsihi	wild	fecal	TN	Sevier	Blue Ridge	2022-05-18	27053	1975	7.300	no
+UHM325-20548	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Morgan	Southwestern Appalachians	2022-05-14	30471	2212	7.259	no
+UHM461-20771	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	19422	1206	6.209	no
+UHM1608-34705	Caudata	Ambystomatidae	Ambystoma texanum	wild	fecal	TN	Coffee	Interior Plateau	2024-01-26	17033	1013	5.947	no
+UHM1406-20762	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	20457	1201	5.871	no
+UHM1405-20761	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	12390	725	5.851	no
+UHM1118-20796	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	20551	1170	5.693	no
+UHM354-20535	Caudata	Plethodontidae	Desmognathus marmoratus	wild	fecal	TN	Sevier	Blue Ridge	2022-05-17	26867	1474	5.486	no
+STP607	Caudata	Plethodontidae	Desmognathus brimleyorum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	55642	2713	4.876	no
+UHM1430-20392	Caudata	Ambystomatidae	Ambystoma barbouri	captive	fecal	TN	Putnam		2023-10-26	22755	1092	4.799	no
+UHM973-20578	Caudata	Ambystomatidae	Ambystoma texanum	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	21018	988	4.701	yes
+STP27	Caudata	Plethodontidae	Plethodon chattahoochee	wild	fecal	GA	Towns	Blue Ridge	2014-05-05	36011	1656	4.599	no
+UHM1256-20570	Caudata	Plethodontidae	Desmognathus aeneus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	28837	1245	4.317	no
+UHM429-20559	Caudata	Plethodontidae	Desmognathus santeetlah	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	30167	1276	4.230	no
+UHM454-20770	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	13323	562	4.218	no
+UHM1212-20803	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	14389	587	4.080	no
+UHM1126-20799	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	16058	637	3.967	no
+STP606	Caudata	Plethodontidae	Desmognathus brimleyorum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	34685	1351	3.895	no
+STP608	Caudata	Plethodontidae	Hemidactylium scutatum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	72734	2740	3.767	no
+UHM422-20766	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	12487	470	3.764	no
+UHM1240-20566	Caudata	Plethodontidae	Desmognathus conanti	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	31683	1163	3.671	no
+UHM1419-20764	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	12449	455	3.655	no
+UHM337-20412	Caudata	Plethodontidae	Desmognathus quadramaculatus	wild	fecal	TN	Sevier	Blue Ridge	2022-05-17	14236	518	3.639	no
+UHM452-20784	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	12024	388	3.227	no
+UHM1223-20810	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	22050	701	3.179	no
+STP602	Caudata	Plethodontidae	Desmognathus brimleyorum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	32628	1028	3.151	no
+UHM2497-41541	Caudata	Ambystomatidae	Ambystoma barbouri	wild	fecal	TN	Wilson	Interior Plateau	2024-12-30	4172	129	3.092	no
+UHM1176-20404	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Franklin	Interior Plateau	2023-05-22	21878	672	3.072	no
+STP748	Caudata	Plethodontidae	Desmognathus welteri	wild	fecal	TN	Hardin	Southeastern Plains	2015-09-24	24329	744	3.058	no
+UHM1334-20417	Caudata	Plethodontidae	Desmognathus santeetlah	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	22691	671	2.957	no
+UHM356-20415	Caudata	Plethodontidae	Desmognathus santeetlah	wild	fecal	TN	Sevier	Blue Ridge	2022-05-17	24575	689	2.804	no
+UHM1356-20541	Caudata	Plethodontidae	Desmognathus santeetlah	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	25420	701	2.758	no
+UHM1414-20763	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	15361	407	2.650	no
+UHM1428-20390	Caudata	Ambystomatidae	Ambystoma barbouri	captive	fecal	TN	Putnam		2023-10-26	21828	575	2.634	no
+UHM435-20547	Caudata	Plethodontidae	Desmognathus adatsihi	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	25139	623	2.478	no
+UHM274-20581	Caudata	Plethodontidae	Desmognathus fuscus	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-13	27497	669	2.433	no
+UHM1163-20405	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Coffee	Interior Plateau	2023-05-22	27503	638	2.320	no
+UHM386-20781	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-18	14658	329	2.245	no
+UHM1535-34673	Caudata	Plethodontidae	Plethodon dorsalis	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	18371	407	2.215	no
+UHM426-20534	Caudata	Plethodontidae	Desmognathus conanti	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	30877	611	1.979	no
+UHM1645-38115	Caudata	Plethodontidae	Plethodon glutinosus	wild	fecal	TN	Coffee	Interior Plateau	2024-03-06	25196	489	1.941	no
+UHM1338-20399	Caudata	Plethodontidae	Eurycea wilderae	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	25693	449	1.748	no
+UHM1291-20416	Caudata	Plethodontidae	Desmognathus santeetlah	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	29797	518	1.738	no
+STP249	Caudata	Ambystomatidae	Ambystoma jeffersonianum	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-03	26678	443	1.661	no
+UHM1324-20413	Caudata	Plethodontidae	Desmognathus quadramaculatus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	23941	391	1.633	no
+UHM418-20765	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	17278	270	1.563	no
+UHM476-20414	Caudata	Plethodontidae	Desmognathus quadramaculatus	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	27572	428	1.552	no
+UHM1124-20798	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	18444	267	1.448	no
+UHM1227-20812	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	23148	322	1.391	no
+UHM1868-34676	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2024-04-10	17607	238	1.352	no
+UHM1623-34696	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2024-02-22	14922	195	1.307	no
+UHM1102-20789	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	10879	139	1.278	no
+UHM1217-20804	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	14599	170	1.164	no
+UHM2368-41542	Caudata	Plethodontidae	Aneides aeneus	captive	fecal	GA			2025-02-22	21012	231	1.099	no
+UHM437-20768	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	13798	150	1.087	no
+UHM1811-38116	Caudata	Plethodontidae	Plethodon glutinosus	wild	fecal	TN	Coffee	Interior Plateau	2024-03-06	31963	347	1.086	no
+STP248	Caudata	Ambystomatidae	Ambystoma jeffersonianum	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-03	18412	186	1.010	yes
+UHM1531-34682	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	31669	303	0.957	no
+UHM1220-20807	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	11369	98	0.862	no
+UHM1274-20554	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	20611	171	0.830	no
+UHM1100-20788	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	11942	99	0.829	no
+UHM1544-34684	Caudata	Plethodontidae	Hemidactylium scutatum	wild	fecal	TN	Coffee	Interior Plateau	2023-12-08	19739	159	0.806	no
+UHM1115-20794	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	18652	148	0.793	no
+UHM252-20558	Caudata	Plethodontidae	Eurycea cirrigera	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-12	35180	267	0.759	no
+UHM1536-38112	Caudata	Plethodontidae	Plethodon dorsalis	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	34432	259	0.752	no
+UHM2366-41585	Caudata	Plethodontidae	Aneides aeneus	captive	fecal	GA			2025-02-22	15181	98	0.646	no
+UHM1534-34654	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	24623	155	0.629	no
+UHM455-20785	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	15421	96	0.623	no
+STP612	Caudata	Plethodontidae	Hemidactylium scutatum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	56385	346	0.614	no
+UHM1210-20802	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	15913	93	0.584	yes
+UHM1432-20393	Caudata	Ambystomatidae	Ambystoma barbouri	captive	fecal	TN	Putnam		2023-10-26	18070	101	0.559	no
+UHM236-20431	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Bledsoe	Southwestern Appalachians	2022-05-12	25210	141	0.559	no
+STP24	Caudata	Plethodontidae	Plethodon chattahoochee	wild	fecal	GA	Towns	Blue Ridge	2014-05-05	26330	143	0.543	no
+UHM1296-20550	Caudata	Plethodontidae	Desmognathus quadramaculatus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	22728	123	0.541	no
+UHM1441-34645	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2023-11-09	19640	102	0.519	no
+UHM425-20767	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	8038	41	0.510	no
+UHM1327-20545	Caudata	Plethodontidae	Desmognathus quadramaculatus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-27	21584	108	0.500	yes
+UHM1541-34657	Caudata	Ambystomatidae	Ambystoma talpoideum	wild	fecal	TN	Coffee	Interior Plateau	2023-12-08	30132	147	0.488	no
+STP213-20423	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	AL	Macon	Southeastern Plains	2014-05-11	25641	124	0.484	no
+UHM294-20427	Caudata	Plethodontidae	Desmognathus fuscus	wild	fecal	TN	Morgan	Southwestern Appalachians	2022-05-14	18752	90	0.480	no
+UHM974-20432	Caudata	Ambystomatidae	Ambystoma texanum	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	10669	51	0.478	no
+UHM1611-34695	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2024-01-26	16641	77	0.463	no
+UHM2487-41543	Caudata	Ambystomatidae	Ambystoma talpoideum	wild	fecal	TN	Coffee	Interior Plateau	2024-12-17	10769	46	0.427	no
+UHM1526-34635	Caudata	Ambystomatidae	Ambystoma barbouri	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	22310	94	0.421	no
+UHM1105-20791	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	17917	72	0.402	no
+UHM1872-38122	Caudata	Plethodontidae	Plethodon glutinosus	wild	fecal	TN	Coffee	Interior Plateau	2024-04-10	32610	131	0.402	no
+UHM1895-34685	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Wilson	Interior Plateau	2024-04-12	21344	80	0.375	no
+STP30	Caudata	Plethodontidae	Plethodon chattahoochee	wild	fecal	GA	Towns	Blue Ridge	2014-05-05	37387	137	0.366	no
+STP610	Caudata	Plethodontidae	Hemidactylium scutatum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	38717	136	0.351	no
+UHM459-20787	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	13390	46	0.344	no
+UHM1402-20759	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	14276	49	0.343	no
+UHM448-20769	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	13912	46	0.331	no
+STP247	Caudata	Ambystomatidae	Ambystoma jeffersonianum	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-03	18254	60	0.329	no
+UHM1517-34679	Caudata	Plethodontidae	Eurycea cirrigera	wild	fecal	TN	Coffee	Interior Plateau	2023-11-30	34614	110	0.318	no
+UHM1287-20543	Caudata	Plethodontidae	Desmognathus santeetlah	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	29222	90	0.308	no
+UHM1145-20801	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-22	20449	61	0.298	no
+UHM1540-38125	Caudata	Plethodontidae	Plethodon dorsalis	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	43377	128	0.295	no
+UHM1383-20594	Caudata	Plethodontidae	Plethodon serratus	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	26619	78	0.293	no
+UHM2492-41582	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2024-12-17	11693	33	0.282	no
+STP29	Caudata	Plethodontidae	Plethodon chattahoochee	wild	fecal	GA	Towns	Blue Ridge	2014-05-05	36183	95	0.263	no
+UHM1400-20757	Caudata	Plethodontidae	Desmognathus monticola	wild	fecal	NC	Haywood	Blue Ridge	2023-05-28	13869	32	0.231	no
+UHM280-20401	Caudata	Plethodontidae	Eurycea cirrigera	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-13	19486	44	0.226	no
+UHM447-20783	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	15916	36	0.226	no
+UHM370-20774	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-18	10711	24	0.224	no
+UHM439-20564	Caudata	Plethodontidae	Desmognathus quadramaculatus	wild	fecal	TN	Sevier	Blue Ridge	2022-05-20	51819	116	0.224	no
+UHM1228-20813	Caudata	Plethodontidae	Plethodon metcalfi	wild	fecal	NC	Haywood	Blue Ridge	2023-05-25	19858	43	0.217	yes
+STP567	Caudata	Plethodontidae	Plethodon mississippi	wild	fecal	LA	tangipahoa	Mississippi Alluvial Plain	2015-03-06	19112	41	0.215	no
+UHM1271-20397	Caudata	Plethodontidae	Eurycea wilderae	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	21168	44	0.208	no
+UHM860-34709	Caudata	Ambystomatidae	Ambystoma maculatum	captive	fecal	TN	Davidson		2023-05-01	21006	43	0.205	no
+STP601	Caudata	Plethodontidae	Desmognathus brimleyorum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	36177	73	0.202	no
+UHM1640-34649	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2024-03-06	27063	53	0.196	no
+UHM375-20778	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-18	17096	25	0.146	no
+UHM1140-20555	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Franklin	Interior Plateau	2023-05-22	25347	35	0.138	no
+UHM467-20772	Caudata	Plethodontidae	Desmognathus imitator	wild	fecal	TN	Sevier	Blue Ridge	2022-05-19	17797	23	0.129	no
+UHM1117-20795	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	12458	16	0.128	no
+UHM1491-34626	Caudata	Ambystomatidae	Ambystoma barbouri	captive	fecal				2023-12-18	33327	42	0.126	no
+UHM1171-20579	Caudata	Plethodontidae	Pseudotriton ruber	wild	fecal	TN	Coffee	Interior Plateau	2023-05-22	23903	29	0.121	yes
+UHM1272-20398	Caudata	Plethodontidae	Eurycea wilderae	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	23232	23	0.099	no
+STP604	Caudata	Plethodontidae	Hemidactylium scutatum	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-08	30117	29	0.096	no
+UHM1128-20800	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	28558	25	0.088	no
+UHM2756-41555	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Wilson	Interior Plateau	2025-04-14	11406	10	0.088	no
+UHM1182-20576	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Franklin	Interior Plateau	2023-05-22	33393	28	0.084	no
+UHM1114-20793	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	16888	14	0.083	no
+UHM905-20598	Caudata	Plethodontidae	Pseudotriton ruber	captive	fecal					31256	26	0.083	yes
+UHM1532-34629	Caudata	Plethodontidae	Eurycea lucifuga	wild	fecal	TN	Rutherford	Interior Plateau	2023-12-05	40991	33	0.081	no
+UHM1113-20792	Caudata	Plethodontidae	Eurycea longicauda	wild	fecal	TN	Franklin	Interior Plateau	2023-05-21	23503	17	0.072	no
+UHM965-20537	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	35871	26	0.072	no
+UHM1649-34642	Caudata	Ambystomatidae	Ambystoma opacum	wild	fecal	TN	Coffee	Interior Plateau	2024-03-06	23407	15	0.064	no
+STP754	Caudata	Plethodontidae	Plethodon mississippi	wild	fecal	TN	Hardin	Southeastern Plains	2015-09-24	37019	20	0.054	no
+UHM998-20618	Caudata	Amphiumidae	Amphiuma tridactylum	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-18	37989	19	0.050	no
+UHM2144-34593	Caudata	Cryptobranchidae	Cryptobranchus alleganiensis	wild	cloacal swab	TN	polk	Blue Ridge Mountains	2024-05-02	33180	13	0.039	no
+UHM886-34661	Caudata	Ambystomatidae	Ambystoma maculatum	captive	fecal				2023-12-18	28769	10	0.035	no
+UHM2141-34590	Caudata	Cryptobranchidae	Cryptobranchus alleganiensis	wild	cloacal swab	TN	polk	Blue Ridge Mountains	2024-05-02	22272	7	0.031	no
+UHM238-20407	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Bledsoe	Southwestern Appalachians	2022-05-12	28947	9	0.031	no
+UHM1177-20546	Caudata	Plethodontidae	Eurycea cirrigera	wild	fecal	TN	Franklin	Interior Plateau	2023-05-22	35164	9	0.026	no
+STP25	Caudata	Plethodontidae	Plethodon chattahoochee	wild	fecal	GA	Towns	Blue Ridge	2014-05-05	36577	9	0.025	no
+STP26	Caudata	Plethodontidae	Plethodon chattahoochee	wild	fecal	GA	Towns	Blue Ridge	2014-05-05	36586	9	0.025	no
+UHM1282-20599	Caudata	Plethodontidae	Desmognathus conanti	wild	fecal	NC	Haywood	Blue Ridge	2023-05-26	31321	7	0.022	no
+STP1719-20422	Caudata	Plethodontidae	Plethodon serratus	wild	fecal	TN	Davidson	Interior Plateau	2021-11-08	30553	5	0.016	no
+UHM211-20406	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-12	26663	4	0.015	no
+UHM2510-41567	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Wilson	Interior Plateau	2024-12-30	17523	2	0.011	no
+UHM372-20775	Caudata	Plethodontidae	Plethodon jordani	wild	fecal	TN	Sevier	Blue Ridge	2022-05-18	36526	4	0.011	no
+UHM215-20408	Caudata	Salamandridae	Notophthalmus viridescens	wild	fecal	TN	Van Buren	Southwestern Appalachians	2022-05-12	31036	3	0.010	no
+UHM2550-41592	Caudata	Ambystomatidae	Ambystoma laterale	captive	fecal	GA			2025-04-12	50887	3	0.006	no
+UHM2423-35995	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	LA	St. John the Baptist	Mississippi Alluvial Plain	2024-07-31	23409	6000	25.631	no
+UHM910-20562	Anura	Dendrobatidae	Phyllobates terribilis	captive	fecal					15255	1719	11.268	no
+UHM2218-35980	Anura	Hylidae	Hyla avivoca	wild	fecal	LA	Tangipahoa	Southern Coastal Plain	2024-07-31	18213	1696	9.312	no
+UHM975-20747	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	15473	1141	7.374	yes
+UHM2184-35998	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-29	19814	1326	6.692	no
+UHM967-20744	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	12527	823	6.570	yes
+UHM519-20582	Anura	Ranidae	Lithobates palustris	wild	fecal	TN	Cheatham	Interior Plateau	2022-10-13	23146	1405	6.070	no
+UHM2221-35981	Anura	Hylidae	Hyla avivoca	wild	fecal	LA	Tangipahoa	Southern Coastal Plain	2024-07-31	25171	1135	4.509	no
+UHM993-20741	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	19116	746	3.902	yes
+STP292	Anura	Ranidae	Lithobates clamitans	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-10	31137	1204	3.867	no
+UHM977-20748	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	17387	642	3.692	no
+UHM2426-35943	Anura	Hylidae	Acris crepitans	wild	fecal	LA	St. John the Baptist	Mississippi Alluvial Plain	2024-07-31	18392	629	3.420	no
+UHM2431-36001	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-31	22721	771	3.393	no
+UHM991-20755	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	21547	497	2.307	no
+UHM1486-34664	Anura	Dendrobatidae	Adelphobates galactonotus	captive	fecal				2023-12-18	16165	345	2.134	no
+UHM2560-41566	Anura	Dendrobatidae	Dendrobates tinctorius	captive	fecal	GA			2025-04-14	3442	72	2.092	no
+UHM2432-36002	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-31	27589	473	1.714	no
+UHM1069-20742	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	24308	385	1.584	no
+UHM2197-35999	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-30	19395	278	1.433	no
+UHM2364-41594	Anura	Hylidae	Agalychnis lemur	captive	fecal	GA			2025-02-22	22755	319	1.402	no
+UHM989-20754	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	10958	144	1.314	yes
+UHM966-20743	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	15984	201	1.258	no
+UHM979-20750	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	13606	157	1.154	yes
+UHM1959-38109	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-29	26125	230	0.880	no
+UHM2198-35958	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-30	21394	162	0.757	no
+UHM969-20745	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	14263	107	0.750	yes
+UHM1484-34656	Anura	Bufonidae	Atelopus balios	captive	fecal				2023-12-18	21809	140	0.642	no
+UHM1088-20738	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	15129	89	0.588	yes
+UHM971-20746	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	11790	68	0.577	no
+STP293	Anura	Ranidae	Lithobates clamitans	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-10	24756	141	0.570	no
+UHM1621-34668	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Coffee	Interior Plateau	2024-02-20	13536	73	0.539	no
+UHM2544-41562	Anura	Scaphiopodidae	Spea multiplicata	captive	fecal	GA			2025-04-12	6218	30	0.482	no
+UHM988-20753	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	15543	71	0.457	no
+UHM1073-20735	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	18638	74	0.397	yes
+UHM1934-35997	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-28	21661	83	0.383	no
+UHM982-20740	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	19589	58	0.296	yes
+STP268-20424	Anura	Ranidae	Lithobates catesbeianus	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-10	21658	52	0.240	no
+UHM2252-34836	Anura	Bufonidae	Rhinella marina	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	27438	59	0.215	no
+UHM984-20751	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	10306	19	0.184	yes
+UHM2429-35993	Anura	Ranidae	Lithobates catesbeianus	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-31	31999	57	0.178	no
+UHM1068-20732	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	16373	22	0.134	no
+UHM1485-34686	Anura	Bufonidae	Melanophryniscus stelzneri	captive	fecal				2023-12-18	25629	34	0.133	no
+UHM1940-35985	Anura	Hylidae	Hyla cinerea	wild	fecal	LA	Tangipahoa	Southern Coastal Plain	2024-07-29	33158	43	0.130	no
+UHM1487-34716	Anura	Hylidae	Agalychnis callidryas	captive	fecal				2023-12-18	18966	22	0.116	no
+UHM2552-41532	Anura	Bufonidae	Rhaebo guttatus	captive	fecal	GA			2025-04-12	48265	56	0.116	no
+UHM1080-20737	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	15649	18	0.115	yes
+UHM2256-34907	Anura	Bufonidae	Rhinella marina	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	23273	26	0.112	no
+UHM2428-36000	Anura	Ranidae	Lithobates clamitans	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-31	27212	28	0.103	no
+UHM985-20752	Anura	Ranidae	Lithobates sphenocephalus	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-17	13413	11	0.082	no
+STP513	Anura	Hylidae	Acris crepitans	wild	fecal	LA	tangipahoa	Southeastern Plains	2015-03-01	46597	36	0.077	no
+UHM1065-20724	Anura	Hylidae	Acris crepitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	31130	23	0.074	no
+UHM1457-34650	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Coffee	Interior Plateau	2023-11-09	27358	15	0.055	no
+STP509	Anura	Hylidae	Acris crepitans	wild	fecal	LA	tangipahoa	Southeastern Plains	2015-03-01	40856	20	0.049	no
+STP586	Anura	Ranidae	Lithobates catesbeianus	wild	fecal	AR	Polk	Ouachita Mountains	2015-06-07	28791	8	0.028	no
+UHM2183-35992	Anura	Bufonidae	Incilius valliceps	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-29	24012	6	0.025	no
+STP294	Anura	Ranidae	Lithobates clamitans	wild	fecal	OH	Hancock	Eastern Corn Belt Plains	2014-09-10	23087	5	0.022	no
+UHM2250-34818	Anura	Bufonidae	Rhinella marina	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	10673	2	0.019	no
+UHM2422-35942	Anura	Hylidae	Acris crepitans	wild	fecal	LA	St. John the Baptist	Mississippi Alluvial Plain	2024-07-31	29336	5	0.017	no
+UHM2559-41546	Anura	Hylidae	Litoria caerulea	captive	fecal	GA			2025-04-14	50259	8	0.016	no
+UHM1467-34701	Anura	Hylidae	Agalychnis dacnicolor	captive	fecal				2023-12-18	27589	4	0.014	no
+UHM1072-20734	Anura	Ranidae	Lithobates clamitans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-19	29802	4	0.013	no
+UHM2549-41620	Anura	Microhylidae	Kaloula pulchra	captive	fecal	GA			2025-04-12	54320	4	0.007	no
+UHM1827-38247	Squamata	Colubridae	Nerodia erythrogaster	wild	cloacal swab	TN	Coffee	Interior Plateau	2024-04-10	60443	3100	5.129	no
+UHM838-20387	Squamata	Viperidae	Crotalus viridis	wild	fecal	TX		Chihuahuan Deserts	2021-07-09	21979	1103	5.018	no
+UHM2328-34845	Squamata	Leiocephalidae	Leiocephalus carinatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	14308	136	0.951	no
+UHM2287-34843	Squamata	Dactyloidae	Anolis distichus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	18208	166	0.912	no
+UHM2335-34855	Squamata	Gekkonidae	Hemidactylus mabouia	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	23475	99	0.422	no
+UHM2206-35996	Squamata	Colubridae	Thamnophis proximus	wild	fecal	LA	Tangipahoa	Mississippi Alluvial Plain	2024-07-30	22277	87	0.391	no
+UHM862-34718	Squamata	Dactyloidae	Anolis smallwoodi	captive	fecal	TN	Davidson		2023-05-01	25772	93	0.361	no
+UHM2270-34902	Squamata	Dactyloidae	Anolis cristatellus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	20606	61	0.296	no
+UHM2274-34824	Squamata	Gekkonidae	Hemidactylus mabouia	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	23080	65	0.282	no
+STP545	Squamata	Phrynosomatidae	Sceloporus undulatus	wild	fecal	LA	tangipahoa	Southeastern Plains	2015-03-04	22690	58	0.256	no
+UHM2331-34885	Squamata	Leiocephalidae	Leiocephalus carinatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	19823	44	0.222	no
+UHM2337-34874	Squamata	Gekkonidae	Hemidactylus mabouia	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	24267	45	0.185	no
+STP673	Squamata	Phrynosomatidae	Sceloporus jarrovii	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-13	31309	56	0.179	no
+UHM2321-34844	Squamata	Leiocephalidae	Leiocephalus carinatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	22986	40	0.174	no
+STP695	Squamata	Teiidae	Aspidoscelis arizonae	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-14	27512	45	0.164	no
+STP746	Squamata	Phrynosomatidae	Urosaurus ornatus	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-16	26910	43	0.160	no
+STP646	Squamata	Teiidae	Aspidoscelis	wild	fecal	TX	brewster	Chihuahuan Deserts	2015-06-10	29199	46	0.158	no
+UHM2329-34877	Squamata	Leiocephalidae	Leiocephalus carinatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	18918	28	0.148	no
+UHM864-34712	Squamata	Dactyloidae	Anolis barbatus	captive	fecal	TN	Davidson		2023-05-01	14341	20	0.139	no
+UHM2278-34867	Squamata	Corytophanidae	Basiliscus vittatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	20551	28	0.136	no
+UHM2304-34876	Squamata	Dactyloidae	Anolis equestris	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-28	19071	26	0.136	no
+STP579	Squamata	Dactyloidae	Anolis carolinensis	wild	fecal	LA	tangipahoa	Southeastern Plains	2015-03-06	22578	29	0.128	no
+UHM1472-34643	Squamata	Corytophanidae	Corytophanes cristatus	captive	fecal				2023-12-18	20799	23	0.111	no
+STP563	Squamata	Scincidae	Scincella lateralis	wild	fecal	LA	tangipahoa	Mississippi Alluvial Plain	2015-03-06	55038	48	0.087	no
+UHM2277-34879	Squamata	Corytophanidae	Basiliscus vittatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	19585	17	0.087	no
+UHM2280-34864	Squamata	Corytophanidae	Basiliscus vittatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	14896	12	0.081	no
+UHM1587-38281	Squamata	Colubridae	Heterodon platirhinos	wild	cloacal swab	TN	Benton	Interior Plateau	2023-09-09	36933	26	0.070	no
+UHM2275-34834	Squamata	Corytophanidae	Basiliscus vittatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	23055	12	0.052	no
+STP710	Squamata	Phrynosomatidae	Urosaurus ornatus	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-14	98916	50	0.051	no
+UHM2289-34895	Squamata	Dactyloidae	Anolis distichus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	37419	17	0.045	no
+STP671	Squamata	Phrynosomatidae	Sceloporus jarrovii	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-13	28631	12	0.042	no
+UHM2285-34820	Squamata	Dactyloidae	Anolis equestris	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-27	26922	11	0.041	no
+UHM1481-34627	Squamata	Anguidae	Abronia graminea	captive	fecal				2023-12-18	24872	10	0.040	no
+STP541	Squamata	Phrynosomatidae	Sceloporus undulatus	wild	fecal	LA	tangipahoa	Southeastern Plains	2015-03-04	34238	10	0.029	no
+UHM2314-34838	Squamata	Leiocephalidae	Leiocephalus carinatus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-29	26211	7	0.027	no
+UHM2745-41277	Squamata	Colubridae	Thamnophis sirtalis	wild	cloacal swab	TN	Hardin	Southeastern Plains	2024-07-17	85146	15	0.018	no
+STP703	Squamata	Phrynosomatidae	Urosaurus ornatus	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-14	20265	3	0.015	no
+UHM863-34662	Squamata	Dactyloidae	Anolis ricordii	captive	fecal	TN	Davidson		2023-05-01	32453	4	0.012	no
+STP685	Squamata	Phrynosomatidae	Sceloporus clarkii	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-13	22139	2	0.009	no
+UHM2266-34908	Squamata	Dactyloidae	Anolis cristatellus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	22357	2	0.009	no
+UHM2267-34870	Squamata	Dactyloidae	Anolis cristatellus	wild	fecal	FL	Miami-Dade	Southern Florida Coastal Plain	2024-05-26	33539	3	0.009	no
+UHM2638-41228	Squamata	Viperidae	Crotalus viridis	wild	cloacal swab	TX	Brewster	Chihuahuan Deserts	2024-08-06	106486	9	0.008	no
+UHM3004-41583	Squamata	Colubridae	Pituophis ruthveni	captive	fecal	TN	Shelby		2024-09-04	29203	2	0.007	no
+STP686	Squamata	Phrynosomatidae	Sceloporus clarkii	wild	fecal	AZ	Cochise	Madrean Archipelago	2015-06-13	68294	4	0.006	no
+UHM999-20617	Testudines	Emydidae	Terrapene carolina	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-18	17400	5	0.029	no
+UHM1011-20606	Testudines	Emydidae	Trachemys scripta elegans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-18	38194	8	0.021	no
+UHM1001-20609	Testudines	Emydidae	Trachemys scripta elegans	wild	fecal	TN	Obion	Mississippi Alluvial Plain	2023-05-18	26880	3	0.011	no

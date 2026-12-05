@@ -1,0 +1,9 @@
+CAZy-family gene trees (repo 220 to 223, validation 226)
+Run 2026-12-02. NOT reported in the manuscript.
+Decision (Leila Shadmani Asdel, 2026-12-03): left out for time, and because the result did not change the
+main story (the mucin-associated repertoire predates Akkermansia). Kept for the reviewer response.
+Result: no Akkermansia copy nested within a free-living genus in any of GH16_3, GH20, GH29, GH33, GH35, GH95
+(SH-aLRT >= 80, UFBoot >= 95). Cross-genus nesting between the two gut genera occurs at few nodes
+(GH20: 43 Amphibiicola copies at 8 nodes; GH95: 21 Akkermansia copies at 1 paralog-like node); GH35 shows none.
+Classification validated: 26 of 26 toy expectations, 0 disagreements over 810 copies (genetree_validation.txt).
+The filtered Count rerun (repo 224, 225) IS reported in the manuscript.

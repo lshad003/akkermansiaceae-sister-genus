@@ -17,11 +17,11 @@ def cls(x):
     if x.startswith("CAND_"): return "C"
     if x.startswith("AKK_clade"): return "A"
     return "O"
-GRP = [("CC", "candidate / candidate", "#1b7837", 16),
-       ("AA", "Akkermansia s.l. / Akkermansia s.l.", "#8c510a", 16),
-       ("CA", "candidate / Akkermansia s.l.", "#b2182b", 16),
-       ("CO", "candidate / other genera", "#4575b4", 13),
-       ("AO", "Akkermansia s.l. / other genera", "#762a83", 11),
+GRP = [("CC", r"$\it{Amphibiicola}$ / $\it{Amphibiicola}$", "#1b7837", 16),
+       ("AA", r"$\it{Akkermansia}$ / $\it{Akkermansia}$", "#8c510a", 16),
+       ("CA", r"$\it{Amphibiicola}$ / $\it{Akkermansia}$", "#b2182b", 16),
+       ("CO", r"$\it{Amphibiicola}$ / other genera", "#4575b4", 13),
+       ("AO", r"$\it{Akkermansia}$ / other genera", "#762a83", 11),
        ("OO", "other genera / other genera", "#999999", 11)]
 
 pts = {k: ([], []) for k, _, _, _ in GRP}
@@ -42,7 +42,7 @@ ax.text(65.8, 16, "65% AAI", fontsize=6.5, color="#666666")
 ax.text(46.5, 51, "50% POCP", fontsize=6.5, color="#666666")
 ax.set_xlabel("AAI (%)", fontsize=9); ax.set_ylabel("POCP (%)", fontsize=9)
 ax.tick_params(labelsize=8)
-ax.legend(fontsize=6.2, loc="upper left", frameon=False)
+ax.legend(fontsize=6.2, loc="lower right", frameon=False)
 for sp in ("top", "right"): ax.spines[sp].set_visible(False)
 plt.tight_layout()
 plt.savefig(OUT + ".pdf", bbox_inches="tight")

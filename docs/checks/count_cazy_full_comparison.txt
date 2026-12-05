@@ -1,0 +1,112 @@
+
+runA: 43 tips; root column in the Count output: N01; other unmatched columns: ['Reductions']
+  GH16_3  same
+      gains  both: Oceaniferularep1of19, Roseibacillusrep1of5, RoseibacillusBrep1of18, SW10rep2of33, N15, AkkermansiaStem
+      losses both: Luteolibacterrep2of146, AKKclade23n1unknown1, AKKclade14n3unknown2mammal1, AKKclade12n3mammal3
+      AkkermansiaStem 1->1 (parent N19 0->0) GAIN
+  GH20    same
+      gains  both: N06, Roseibacillusrep1of5, N14, JAXGLL01rep1of1, N18, N19
+      losses both: none
+      AkkermansiaStem 1->1 (parent N19 1->1)
+  GH29    same
+      gains  both: N03, JAPKDA01rep1of2
+      losses both: Rubritalearep1of16, N12, N18
+      AkkermansiaStem 1->1 (parent N19 1->1)
+  GH33    CHANGED
+      gains  old : Oceaniferularep1of19, N12, N16, N18, N19
+      gains  new : Oceaniferularep1of19, N13, N16, N18, N19
+      losses old : none
+      losses new : none
+      AkkermansiaStem 1->1 (parent N19 1->1)
+  GH35    same
+      gains  both: Oceaniferularep1of19, SW10rep1of33, Haloferularep1of27, Luteolibacterrep1of146, AKKclade17n3amphibian3, AKKclade22n1unknown1, AKKclade06n11amphibian11, N26, N28, AKKclade15n3unknown2mammal1, N33
+      losses both: AKKclade11n4mammal3unknown1
+      AkkermansiaStem 0->0 (parent N19 0->0)
+  GH95    same
+      gains  both: N04, JAPKDA01rep1of2, Luteolibacterrep1of146
+      losses both: Rubritalearep1of16, N12, N17, AKKclade19n1fish1
+      AkkermansiaStem 1->1 (parent N19 1->1)
+
+runB: 60 tips; root column in the Count output: N01; other unmatched columns: ['Reductions']
+  GH16_3  same
+      gains  both: Oceaniferularep1of19, Roseibacillusrep1of5, RoseibacillusBrep1of18, SW10rep2of33, N15, SharedGutAncestor, N35
+      losses both: Luteolibacterrep2of146, NOVELsp09n4, N33, AKKclade23n1unknown1, AKKclade14n3unknown2mammal1, AKKclade12n3mammal3
+      SharedGutAncestor 1->1 (parent N19 0->0) GAIN; AkkermansiaStem 1->1 (parent SharedGutAncestor 1->1)
+  GH20    same
+      gains  both: N06, Roseibacillusrep1of5, N14, JAXGLL01rep1of1, N18, N19
+      losses both: none
+      SharedGutAncestor 1->1 (parent N19 1->1); AkkermansiaStem 1->1 (parent SharedGutAncestor 1->1)
+  GH29    same
+      gains  both: N03, JAPKDA01rep1of2
+      losses both: Rubritalearep1of16, N12, N18, NOVELsp13n1
+      SharedGutAncestor 1->1 (parent N19 1->1); AkkermansiaStem 1->1 (parent SharedGutAncestor 1->1)
+  GH33    CHANGED
+      gains  old : Oceaniferularep1of19, N12, N16, N18, N19
+      gains  new : Oceaniferularep1of19, N13, N16, N18, N19
+      losses old : none
+      losses new : none
+      SharedGutAncestor 1->1 (parent N19 1->1); AkkermansiaStem 1->1 (parent SharedGutAncestor 1->1)
+  GH35    same
+      gains  both: Oceaniferularep1of19, SW10rep1of33, Haloferularep1of27, Luteolibacterrep1of146, SharedGutAncestor, AKKclade15n3unknown2mammal1, N49
+      losses both: AKKclade01n39amphibian39, AKKclade02n36amphibian24unknown8, AKKclade05n14amphibian13unknown1, N45, AKKclade11n4mammal3unknown1
+      SharedGutAncestor 1->1 (parent N19 0->0) GAIN; AkkermansiaStem 1->1 (parent SharedGutAncestor 1->1)
+  GH95    same
+      gains  both: N04, JAPKDA01rep1of2, Luteolibacterrep1of146
+      losses both: Rubritalearep1of16, N12, N17, AKKclade19n1fish1
+      SharedGutAncestor 1->1 (parent N19 1->1); AkkermansiaStem 1->1 (parent SharedGutAncestor 1->1)
+
+narrow: 29 tips; root column in the Count output: M01; other unmatched columns: ['Reductions']
+  GH16_3  same
+      gains  both: M02
+      losses both: Luteolibacterrep2of146, AKKclade23n1unknown1, AKKclade14n3unknown2mammal1, AKKclade12n3mammal3
+      AkkermansiaStem 1->1 (parent M02 1->1)
+  GH20    same
+      gains  both: ROOT
+      losses both: Haloferularep1of27
+      AkkermansiaStem 1->1 (parent M02 1->1)
+  GH29    same
+      gains  both: Haloferularep1of27, AkkermansiaStem
+      losses both: none
+      AkkermansiaStem 1->1 (parent M02 0->0) GAIN
+  GH33    CHANGED
+      gains  old : M02
+      gains  new : M04, AkkermansiaStem
+      losses old : none
+      losses new : none
+      AkkermansiaStem 1->1 (parent M02 1->0) GAIN
+  GH35    same
+      gains  both: Haloferularep1of27, Luteolibacterrep1of146, AKKclade17n3amphibian3, AKKclade22n1unknown1, AKKclade06n11amphibian11, M12, M14, AKKclade15n3unknown2mammal1, M19
+      losses both: AKKclade11n4mammal3unknown1
+      AkkermansiaStem 0->0 (parent M02 0->0)
+  GH95    same
+      gains  both: Haloferularep1of27, Luteolibacterrep1of146, AkkermansiaStem
+      losses both: AKKclade19n1fish1
+      AkkermansiaStem 1->1 (parent M02 0->0) GAIN
+
+broad: 43 tips; root column in the Count output: M01; other unmatched columns: ['Reductions']
+  GH16_3  same
+      gains  both: Oceaniferularep1of19, Roseibacillusrep1of5, RoseibacillusBrep1of18, SW10rep2of33, M12, AkkermansiaStem
+      losses both: Luteolibacterrep2of146, AKKclade23n1unknown1, AKKclade14n3unknown2mammal1, AKKclade12n3mammal3
+      AkkermansiaStem 1->1 (parent M17 0->0) GAIN
+  GH20    same
+      gains  both: ROOT, Roseibacillusrep1of5, M11, JAXGLL01rep1of1, M15, M17
+      losses both: M04
+      AkkermansiaStem 1->1 (parent M17 1->1)
+  GH29    same
+      gains  both: M02, JAPKDA01rep1of2
+      losses both: M09, M15, M41
+      AkkermansiaStem 1->1 (parent M17 1->1)
+  GH33    CHANGED
+      gains  old : Oceaniferularep1of19, M09, M13, M15, M17
+      gains  new : Oceaniferularep1of19, M10, M13, M15, M17
+      losses old : none
+      losses new : none
+      AkkermansiaStem 1->1 (parent M17 1->1)
+  GH35    same
+      gains  both: Oceaniferularep1of19, SW10rep1of33, Haloferularep1of27, Luteolibacterrep1of146, AKKclade17n3amphibian3, AKKclade22n1unknown1, AKKclade06n11amphibian11, M24, M26, AKKclade15n3unknown2mammal1, M31
+      losses both: AKKclade11n4mammal3unknown1
+      AkkermansiaStem 0->0 (parent M17 0->0)
+  GH95    same
+      gains  both: M02, JAPKDA01rep1of2, Luteolibacterrep1of146
+      losses both: M09, M14, AKKclade19n1fish1, M40
+      AkkermansiaStem 1->1 (parent M17 1->1)

@@ -1,0 +1,22 @@
+PART 1: toy trees through the unmodified classification script
+   26 of 26 expectations met
+
+PART 2: real trees, rooting on the free-living genus nearest the species-tree root
+GH16_3: 61 gut copies recomputed, 0 disagree with the TSV
+   Akkermansia nested_in_Amphibiicola, overlap 0: 1 copies at 1 distinct nesting nodes
+   Amphibiicola nested_in_Akkermansia, overlap 0: 5 copies at 3 distinct nesting nodes
+GH20: 279 gut copies recomputed, 0 disagree with the TSV
+   Akkermansia nested_in_Amphibiicola, overlap 0: 4 copies at 3 distinct nesting nodes
+   Amphibiicola nested_in_Akkermansia, overlap 0: 43 copies at 8 distinct nesting nodes
+GH29: 146 gut copies recomputed, 0 disagree with the TSV
+   Akkermansia nested_in_Amphibiicola, overlap > 0: 3 copies at 2 distinct nesting nodes
+   Amphibiicola nested_in_Akkermansia, overlap 0: 21 copies at 3 distinct nesting nodes
+   Amphibiicola nested_in_Akkermansia, overlap > 0: 4 copies at 2 distinct nesting nodes
+GH33: 117 gut copies recomputed, 0 disagree with the TSV
+   Amphibiicola nested_in_Akkermansia, overlap 0: 5 copies at 2 distinct nesting nodes
+GH35: 70 gut copies recomputed, 0 disagree with the TSV
+GH95: 137 gut copies recomputed, 0 disagree with the TSV
+   Akkermansia nested_in_Amphibiicola, overlap 0: 4 copies at 2 distinct nesting nodes
+   Akkermansia nested_in_Amphibiicola, overlap > 0: 21 copies at 1 distinct nesting nodes
+   Amphibiicola nested_in_Akkermansia, overlap 0: 5 copies at 2 distinct nesting nodes
+   Amphibiicola nested_in_Akkermansia, overlap > 0: 2 copies at 1 distinct nesting nodes

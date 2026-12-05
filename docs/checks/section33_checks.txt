@@ -1,0 +1,14 @@
+GTDB-Tk r232 summary: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/gtdbtk_r232_105/classify/gtdbtk.bac120.summary.tsv
+  columns: user_genome, classification, closest_genome_reference, closest_genome_reference_radius, closest_genome_taxonomy, closest_genome_ani, closest_genome_af, closest_placement_reference, closest_placement_radius, closest_placement_taxonomy, closest_placement_ani, closest_placement_af, pplacer_taxonomy, classification_method, note, other_related_references(genome_id,species_name,radius,ANI,AF), msa_percent, translation_table, red_value, warnings
+  genomes (control excluded): 105 | in Table S1: 105
+  genus assignments: {'CAZNVW01': 105}
+  classification_method: {'taxonomic novelty determined using RED': 105}
+  closest_genome_reference: {'N/A': 105}
+  closest_placement_reference: {'N/A': 105}
+  note: {'classification based on placement in class-level tree': 105}
+  RED all          n 105  min 0.9084  max 0.9821  median 0.9372
+  RED EHI          n  51  min 0.9156  max 0.9505  median 0.9368
+  RED this study   n  54  min 0.9084  max 0.9821  median 0.9375
+Tree: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/caznvw_tree/iqtree785/tree785.treefile
+  five low-AAI clusters C286,C294,C296,C298,C300: 26 genomes
+  smallest clade holding all five: 106 tips | other species clusters inside: 12 (C287,C288,C289,C290,C291,C292,C293,C295,C297,C299,C301,C302) | contains CAZNVW01: True

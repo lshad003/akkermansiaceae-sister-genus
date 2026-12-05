@@ -6,7 +6,7 @@ import numpy as np
 BASE = "/bigdata/stajichlab/lshad003/ch3-chitin-evolution"
 SRC  = BASE + "/results/novel_akk_tree/novel_genus_function.tsv"
 FREE = BASE + "/results/novel_akk_tree/cazy_polarized.tsv"
-OUT  = BASE + "/results/novel_akk_tree/Figure4_mucin_prevalence"
+OUT  = BASE + "/results/novel_akk_tree/Figure3_mucin_prevalence"
 
 rows = {r["family"]: r for r in csv.DictReader(open(SRC), delimiter="\t")}
 fr   = {r["family"]: r for r in csv.DictReader(open(FREE), delimiter="\t")}
@@ -18,15 +18,15 @@ if miss:
     print("REFUSED: no pct_FREE for", miss); raise SystemExit(1)
 print("families:", len(mucin))
 
-cols = [("pct_novel",         "Ca. Novel genus\namphibian (105)"),
-        ("pct_akk_amph",      "Akkermansia\namphibian (94)"),
-        ("pct_akk_podarcis",  "Akkermansia\nreptile (137)"),
-        ("pct_akk_mammal",    "Akkermansia\nmammal (71)"),
-        ("pct_akk_gtdb",      "Akkermansia\nGTDB (42)")]
+cols = [("pct_novel",         "$\\it{Amphibiicola}$\namphibian (105)"),
+        ("pct_akk_amph",      "$\\it{Akkermansia}$\namphibian (94)"),
+        ("pct_akk_podarcis",  "$\\it{Akkermansia}$\nreptile (137)"),
+        ("pct_akk_mammal",    "$\\it{Akkermansia}$\nmammal (71)"),
+        ("pct_akk_gtdb",      "$\\it{Akkermansia}$\nGTDB (42)")]
 
 M = np.array([[float(rows[f][c]) for c, _ in cols] + [float(fr[f]["pct_FREE"])]
               for f in mucin])
-labels = [l for _, l in cols] + ["Free-living\nAkkermansiaceae (280)"]
+labels = [l for _, l in cols] + ["Free-living\n$\\it{Akkermansiaceae}$ (280)"]
 
 fig, ax = plt.subplots(figsize=(10.5, 8))
 im = ax.imshow(M, cmap="RdYlBu_r", vmin=0, vmax=100, aspect="auto")
