@@ -42,9 +42,9 @@ FAMS = ["GH16_3", "GH20", "GH29", "GH33", "GH35", "GH95"]
 SH, UFB = 80.0, 95.0
 COL = {"Amphibiicola": "#1b9e77", "Akkermansia": "#a6611a", "free-living": "#7570b3"}
 INK = "#222222"
-META_PDF = {"Author": "Leila Shadmani Asdel", "Creator": "Leila Shadmani Asdel",
-            "Producer": "Leila Shadmani Asdel"}
-META_PNG = {"Author": "Leila Shadmani Asdel", "Software": "Leila Shadmani Asdel"}
+META_PDF = {"Author": None, "Creator": None,
+            "Producer": None}
+META_PNG = {"Author": None, "Software": None}
 lines = []
 
 

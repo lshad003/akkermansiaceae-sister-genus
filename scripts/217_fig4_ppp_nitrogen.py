@@ -24,7 +24,7 @@ W = R + "/results/ppp_unified_d3"
 CEN = R + "/results/gh75_census_v3/gh75_verru_census_per_genome_familyfilled_v3.tsv"
 NOV = R + "/results/novel_akk_tree/novel_size_gc.tsv"
 OUT = R + "/results/figures/Figure4_ppp_nitrogen"
-AUTHOR = "Leila Shadmani Asdel"
+AUTHOR = None
 EXPECT = {("Amphibiicola", "PII"): (95, 105), ("Akkermansia", "PII"): (1, 346),
           ("Amphibiicola", "GlnD"): (98, 105), ("Akkermansia", "GlnD"): (0, 346),
           ("Amphibiicola", "GS type II"): (82, 105), ("Akkermansia", "GS type II"): (0, 346),

@@ -218,7 +218,7 @@ fig.text(0.5, 0.015, "black: orthogroups reconstructed at the node     green: ga
          ha="center", fontsize=7, color=MUTED)
 fig.subplots_adjust(left=0.01, right=0.99, top=0.95, bottom=0.05, wspace=0.05)
 for e in ("pdf", "png"):
-    md = ({"Author": "Leila Shadmani Asdel", "Creator": None, "Producer": None} if e == "pdf"
-          else {"Author": "Leila Shadmani Asdel", "Software": None})
+    md = ({"Author": None, "Creator": None, "Producer": None} if e == "pdf"
+          else {"Author": None, "Software": None})
     fig.savefig("%s.%s" % (OUT, e), dpi=300, metadata=md)
     print("wrote %s.%s" % (OUT, e))

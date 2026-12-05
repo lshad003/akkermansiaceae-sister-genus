@@ -74,7 +74,7 @@ ax.set_yticks(ax.get_yticks())
 ax.set_yticklabels(_labs, fontsize=9)
 for ext in ("pdf", "png"):
     p = "%s/FigureS4_chitin_panel.%s" % (OUTD, ext)
-    _md = {"Author": "Leila Shadmani Asdel", "Creator": None, "Producer": None}
+    _md = {"Author": None, "Creator": None, "Producer": None}
     if ext == "png":
-        _md = {"Author": "Leila Shadmani Asdel", "Software": None}
+        _md = {"Author": None, "Software": None}
     fig.savefig(p, dpi=300, bbox_inches="tight", metadata=_md); print("wrote", p)

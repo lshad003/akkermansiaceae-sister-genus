@@ -65,5 +65,5 @@ fig.text(0.5, 0.02, "black: orthogroups reconstructed at the node    green: gain
          ha="center", fontsize=7.8, color="#6a6a6a")
 fig.tight_layout(rect=[0, 0.045, 1, 1])
 for e in ("pdf", "png"):
-    fig.savefig("%s.%s" % (OUT, e), dpi=300, bbox_inches="tight", metadata=({"Author": "Leila Shadmani Asdel", "Creator": None, "Producer": None} if e == "pdf" else ({"Author": "Leila Shadmani Asdel", "Software": None} if e == "png" else None)))
+    fig.savefig("%s.%s" % (OUT, e), dpi=300, bbox_inches="tight", metadata=({"Author": None, "Creator": None, "Producer": None} if e == "pdf" else ({"Author": None, "Software": None} if e == "png" else None)))
     print("wrote %s.%s" % (OUT, e))
