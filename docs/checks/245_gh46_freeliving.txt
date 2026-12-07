@@ -1,0 +1,22 @@
+== free-living genus list in repo scripts/59_*
+  59_cazy_polarize_freeliving.py:15: FREE_GENERA={"Luteolibacter","Haloferula","Rubritalea","Roseibacillus","Roseibacillus_B",
+  59_cazy_polarize_freeliving.py:16:              "SW10","Oceaniferula","UBA956","Persicirhabdus","WTJZ01"}
+  59_cazy_polarize_freeliving.py:27: G["FREE"]=[r for r in rows if gen(r) in FREE_GENERA]
+  59_cazy_polarize_freeliving.py:29: fg=collections.Counter(gen(r) for r in G["FREE"])
+  59_cazy_polarize_freeliving.py:80:     pA,_,_=prev("AKK_all",f); pf,_,_=prev("FREE",f)
+  59_cazy_polarize_freeliving.py:85:     w.writerow(["family","pct_NOVEL","pct_AKK_amph","pct_AKK_all","pct_FREE","polarity"])
+  59_cazy_polarize_freeliving.py:93: print("\n=== POLARIZED: novel has it, Akkermansia lacks it, FREE-LIVING ALSO HAS IT")
+  59_cazy_polarize_freeliving.py:95: print("%-8s %8s %8s %8s %8s" % ("family","NOVEL","AKKamph","AKKall","FREE"))
+
+== GH46 prevalence (genomes with a dbCAN table)
+  Amphibiicola                                   GH46 31 of 105 (29.5%)
+  Akkermansia                                    GH46 0 of 346 (0.0%)
+  free-living, 8 genera (script 60)              GH46 2 of 275 (0.7%)
+     genera: {'Luteolibacter': 145, 'SW10': 33, 'Haloferula': 27, 'Oceaniferula': 19, 'Roseibacillus_B': 18, 'Rubritalea': 16, 'UBA956': 12, 'Roseibacillus': 5}
+     GH46 genomes: RS_GCF_039920825.1 (Luteolibacter), GB_GCA_031372635.1 (Luteolibacter)
+  free-living, 10 genera                         GH46 2 of 280 (0.7%)
+     genera: {'Luteolibacter': 145, 'SW10': 33, 'Haloferula': 27, 'Oceaniferula': 19, 'Roseibacillus_B': 18, 'Rubritalea': 16, 'UBA956': 12, 'Roseibacillus': 5, 'WTJZ01': 4, 'Persicirhabdus': 1}
+     GH46 genomes: RS_GCF_039920825.1 (Luteolibacter), GB_GCA_031372635.1 (Luteolibacter)
+  free-living, all other genera in the family    GH46 2 of 289 (0.7%)
+     genera: {'Luteolibacter': 145, 'SW10': 33, 'Haloferula': 27, 'Oceaniferula': 19, 'Roseibacillus_B': 18, 'Rubritalea': 16, 'UBA956': 12, 'Roseibacillus': 5, 'WTJZ01': 4, 'JAPKDA01': 2, 'UBA4581': 2, 'Persicirhabdus': 1, 'JAXGLL01': 1, 'CALFDI01': 1, 'CALFBI01': 1, 'CAXIBU01': 1, 'CALLBE01': 1}
+     GH46 genomes: RS_GCF_039920825.1 (Luteolibacter), GB_GCA_031372635.1 (Luteolibacter)

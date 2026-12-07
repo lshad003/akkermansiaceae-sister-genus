@@ -93,6 +93,9 @@ analysis cluster.
 
 ## Script index
 
+Figure and table numbers in this index are those in use when each script was written. The current numbering is given in the Main figures, Supplementary figures and Supplementary tables sections above.
+
+
 Generated from the build manifest (244 scripts).
 
 | No. | File | Description |
@@ -341,3 +344,4 @@ Generated from the build manifest (244 scripts).
 | 242 | `scripts/242_fig_ppp_loss_v2.py` | Pathway presence figure from the single unified search |
 | 243 | `scripts/243_fig_ppp_operon_v3.py` | zwf and opcA arrangement by genus, drawn from the linkage table |
 | 244 | `scripts/244_ms_check_section31.py` | Read-only checks behind the manuscript Section 3.1 edits (2026-11-16, v2: exact paths). |
+| 245 | `scripts/245_check_gh46_freeliving.py` | GH46 prevalence in Amphibiicola, Akkermansia and the 280 free-living genomes (10 genera of repo 59); output `docs/checks/245_gh46_freeliving.txt` |

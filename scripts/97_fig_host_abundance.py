@@ -38,7 +38,7 @@ ax[0].set_ylabel("samples with $\\it{Amphibiicola}$ detected (%)", fontsize=9)
 ax[0].set_ylim(0, 78); ax[0].set_xlim(-0.6, 3.6)
 ax[0].spines[["top","right"]].set_visible(False)
 ax[0].tick_params(labelsize=8)
-ax[0].set_title("a   Prevalence", loc="left", fontsize=11, fontweight="600", pad=10)
+ax[0].set_title("A   Prevalence", loc="left", fontsize=11, fontweight="600", pad=10)
 
 # right: abundance among positives
 for i, o in enumerate(ORD):
@@ -61,7 +61,7 @@ ax[1].set_xticks(range(4)); ax[1].set_xticklabels(LAB, fontsize=9)
 ax[1].set_ylabel("share of the community where detected (%, log)", fontsize=9)
 ax[1].spines[["top","right"]].set_visible(False)
 ax[1].tick_params(labelsize=8)
-ax[1].set_title("b   Abundance where present", loc="left", fontsize=11, fontweight="600", pad=10)
+ax[1].set_title("B   Abundance where present", loc="left", fontsize=11, fontweight="600", pad=10)
 
 fig.tight_layout()
 fig.savefig(OUT+".pdf")
