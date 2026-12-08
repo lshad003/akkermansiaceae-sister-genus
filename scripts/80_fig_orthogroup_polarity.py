@@ -51,7 +51,7 @@ for v in (10, 70):
     ax.axhline(v, color="#cccccc", lw=0.8, ls="--", zorder=1)
 
 for x, y, t, c in [(88, 60, "retained across\nboth gut genera\n%s" % "{:,}".format(S), "#6a6a6a"),
-                   (30, 4,  "lost at the shared\ngut ancestor\n%s" % "{:,}".format(B), RED),
+                   (30, 4,  "rare or absent in\nboth gut genera\n%s" % "{:,}".format(B), RED),
                    (22, 92, "$\\it{Akkermansia}$\nenriched\n%d" % C, PURPLE)]:
     ax.text(x, y, t, fontsize=8.5, color=c, ha="center", va="center", linespacing=1.35,
             bbox=dict(boxstyle="round,pad=0.35", fc="#ffffff", ec="none", alpha=0.82), zorder=4)
@@ -78,7 +78,7 @@ ax.set_title("A   Orthogroup occupancy across %s polarized orthogroups"
              % "{:,}".format(len(rows)), fontsize=11, loc="left", pad=10)
 
 handles = [Line2D([], [], marker="o", ls="", ms=5, color=GREY,   label="retained across both gut genera (%s)" % "{:,}".format(S)),
-           Line2D([], [], marker="o", ls="", ms=5, color=RED,    label="lost at the shared gut ancestor (%s)" % "{:,}".format(B)),
+           Line2D([], [], marker="o", ls="", ms=5, color=RED,    label="rare or absent in both gut genera (%s)" % "{:,}".format(B)),
            Line2D([], [], marker="o", ls="", ms=5, color=BLUE,   label="lost on the $\\it{Akkermansia}$ branch (%d)" % A),
            Line2D([], [], marker="o", ls="", ms=5, color=GREEN,  label="restricted to $\\it{Amphibiicola}$ (%d)" % D),
            Line2D([], [], marker="o", ls="", ms=5, color=PURPLE, label="$\\it{Akkermansia}$ enriched (%d)" % C)]
@@ -96,7 +96,7 @@ ins.text(0.77, 0.92, "$\\it{Amphibiicola}$", fontsize=7.5, va="center", color="#
 ins.text(0.77, 0.62, "Akkermansia", fontsize=7.5, va="center", color="#333333", style="italic")
 ins.text(0.62, 0.14, "free-living", fontsize=7.5, va="center", color="#6a6a6a")
 ins.plot([0.35], [0.78], marker="o", ms=7, color="#ffffff", mec=RED, mew=1.7)
-ins.text(0.35, 0.99, "%s lost" % "{:,}".format(B), fontsize=7.5, color=RED,
+ins.text(0.35, 0.99, "%s rare or absent" % "{:,}".format(B), fontsize=7.5, color=RED,
          ha="center", va="bottom")
 ins.plot([0.60], [0.62], marker="o", ms=7, color="#ffffff", mec=BLUE, mew=1.7)
 ins.text(0.60, 0.47, "%d lost" % A, fontsize=7.5, color=BLUE, ha="center", va="top")
@@ -118,7 +118,7 @@ if not Bd:
     print("REFUSED: no category B rows in the enrichment table"); sys.exit(1)
 
 keys = sorted(Bd, key=lambda k: -float(Bd[k]["background_pct"]))
-names = {k: Bd[k]["COG_name"] for k in keys}
+names = {k: Bd[k]["COG_name"].replace("defence", "defense") for k in keys}
 yp = np.arange(len(keys))[::-1]
 h = 0.27
 
@@ -127,7 +127,7 @@ bb = [float(Bd[k]["set_pct"]) for k in keys]
 aa = [float(Ad[k]["set_pct"]) if k in Ad else 0.0 for k in keys]
 
 ax2.barh(yp + h, bg, height=h, color=GREY, label="retained across both gut genera")
-ax2.barh(yp,     bb, height=h, color=RED,  label="lost at the shared gut ancestor")
+ax2.barh(yp,     bb, height=h, color=RED,  label="rare or absent in both gut genera")
 ax2.barh(yp - h, aa, height=h, color=BLUE, label="lost on the $\\it{Akkermansia}$ branch")
 
 def star(q):
@@ -156,7 +156,7 @@ ax2.tick_params(axis="x", labelsize=8)
 ax2.tick_params(axis="y", length=0)
 ax2.legend(fontsize=8, frameon=False, loc="upper left",
            bbox_to_anchor=(0.0, -0.075), ncol=1, handlelength=1.6)
-ax2.set_title("B   Functional composition of the two loss events", fontsize=11, loc="left", pad=10)
+ax2.set_title("B   Functional composition of the polarized sets", fontsize=11, loc="left", pad=10)
 
 for ext in ("pdf", "png"):
     out = f"{OUTD}/Figure_orthogroup_polarity.{ext}"
