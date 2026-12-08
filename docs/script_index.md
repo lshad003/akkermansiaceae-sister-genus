@@ -1,6 +1,6 @@
 # *Amphibiicola*: analysis record and script index
 
-This is the full analysis record, moved here from the repository README on 8 December 2026. Paths are relative to the repository root.
+This is the full analysis record, moved here from the repository README on 7 December 2026. Paths are relative to the repository root.
 
 This repository is the analysis record for the manuscript describing *Amphibiicola*, a genus of
 Akkermansiaceae recovered from amphibian gut metagenomes and the closest known sister lineage of
