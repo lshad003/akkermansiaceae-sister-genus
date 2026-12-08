@@ -11,7 +11,7 @@ Code, figures and supplementary tables for the manuscript
 ## Data availability
 
 - Metagenomic reads and the 54 *Amphibiicola* MAGs generated in this study have been submitted to NCBI under BioProject PRJNA1515299 (BioSamples SAMN62902841 to SAMN62902894). The designated type genome, UHM1073.23039_R.bin.125, is associated with BioSample SAMN62902842 and SRA run SRR40286475.
-- The other 51 *Amphibiicola* genomes are available from the Earth Hologenome Initiative catalogue ([Gaun et al. 2025, *GigaScience* 14:giaf102](https://doi.org/10.1093/gigascience/giaf102)).
+- The other 51 *Amphibiicola* genomes are available from the Earth Hologenome Initiative catalog ([Gaun et al. 2025, *GigaScience* 14:giaf102](https://doi.org/10.1093/gigascience/giaf102)).
 - The proposed names *Amphibiicola* gen. nov. and *Amphibiicola occulta* sp. nov. have been submitted to the SeqCode Registry ([seqco.de/r:k6dtdm83](https://seqco.de/r:k6dtdm83)).
 
 ## Taxonomy
@@ -67,22 +67,22 @@ Scripts in `scripts/` and `jobs/` share one numbered series. The number identifi
 - **Table S15.** Amplicon samples with *Amphibiicola*-matching reads. File: [`TableS15_amplicon_positive_samples.tsv`](tables/TableS15_amplicon_positive_samples.tsv). Script: [`194_build_table_s17.py`](scripts/194_build_table_s17.py).
 - **Table S16.** AAI of amphibian-derived *Akkermansia* to the Dali et al. references. File: [`TableS16_amphibian_akk_vs_dali_refs.tsv`](tables/TableS16_amphibian_akk_vs_dali_refs.tsv). Script: [`115_amph_akk_vs_dali.py`](scripts/115_amph_akk_vs_dali.py).
 - **Table S17.** AAI of the tortoise genomes to the proposed type genome. File: [`TableS17_tortoise_aai_vs_type.tsv`](tables/TableS17_tortoise_aai_vs_type.tsv). Script: [`154_tortoise_aai_vs_type.sh`](jobs/154_tortoise_aai_vs_type.sh).
-- **Tables S1 to S17 (workbook).** Workbook of the tables above, with display changes only. File: [`Supplementary_Tables.xlsx`](tables/Supplementary_Tables.xlsx). Script: [`227_build_supplementary_workbook.py`](scripts/227_build_supplementary_workbook.py).
+- **Tables S1 to S17 (workbook).** Workbook of the tables above. Its Table S2 sheet adds the GTDB r232 genus, placement RED and 16S provenance columns described in the legend; the other sheets differ from the TSV files in display only. File: [`Supplementary_Tables.xlsx`](tables/Supplementary_Tables.xlsx). Script: [`227_build_supplementary_workbook.py`](scripts/227_build_supplementary_workbook.py).
 
 Some script names carry figure or table numbers from before the supplement was renumbered. [`docs/supplement_numbering.tsv`](docs/supplement_numbering.tsv) maps old to new names.
 
 ### Outgroup check of gene loss
 
-Orthogroups with patterns consistent with loss at the common ancestor of the two gut genera were checked against outgroup genomes: each Verrucomicrobiaceae protein was assigned to the orthogroup of its best DIAMOND hit.
+The 1,047 orthogroups found in at most 5% of the representatives of both gut genera and in at least five free-living genera were checked against an outgroup family. Each protein of 77 Verrucomicrobiaceae genomes (12 genera) was assigned to the orthogroup of its best DIAMOND v0.9.14 hit (E-value at most 1e-10, identity at least 25%, alignment covering at least 50% of both sequences). An orthogroup was counted as present in the outgroup when proteins from at least two genera were assigned to it; 717 of the 1,047 were.
 
 - Script: [`248_optionA_outgroup.py`](scripts/248_optionA_outgroup.py)
 - SLURM job: [`249_run_optionA_outgroup.sbatch`](jobs/249_run_optionA_outgroup.sbatch)
 - Summary: [`248_optionA_outgroup_summary.txt`](docs/checks/248_optionA_outgroup_summary.txt)
 - Result for each orthogroup: [`og_outgroup_presence.tsv`](tables/og_outgroup_presence.tsv)
 
-## Software and reproduction
+## Software
 
-Analyses were run on the UC Riverside high-performance computing cluster under SLURM. Tools and versions are given in the manuscript Methods, and [`jobs/127_pin_tool_versions.sh`](jobs/127_pin_tool_versions.sh) records the versions installed on the cluster. Scripts keep the absolute cluster paths they were run with, and most begin with a header naming their inputs and output. They record how each result was produced; they are not a pipeline that runs end to end without the cluster data.
+Analyses were run on the UC Riverside high-performance computing cluster under SLURM. Software and versions are listed in the manuscript Methods. Scripts use the file paths of that cluster and need to be edited to run elsewhere.
 
 ## Further documentation
 
