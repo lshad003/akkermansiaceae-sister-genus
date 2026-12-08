@@ -1,0 +1,74 @@
+== tree: 1568 nodes, 785 tips, root children 3
+tips by group: {'Akkermansia': 187, 'Amphibiicola': 105, 'CAZNVW01': 1, 'FL:CALFBI01': 1, 'FL:CALFDI01': 1, 'FL:CALLBE01': 1, 'FL:CAXIBU01': 1, 'FL:Haloferula': 27, 'FL:JAPKDA01': 2, 'FL:JAXGLL01': 1, 'FL:Luteolibacter': 145, 'FL:Oceaniferula': 19, 'FL:Persicirhabdus': 1, 'FL:Roseibacillus': 5, 'FL:Roseibacillus_B': 18, 'FL:Rubritalea': 16, 'FL:SW10': 33, 'FL:UBA4581': 2, 'FL:UBA956': 12, 'FL:WTJZ01': 4, 'X': 203}
+unmatched (X) tips: 203; first 12: ['Luteolibacter|GTDB_r226_rep|unknown|GH75_0|GB_GCA_031371445.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_002298145.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_028714515.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_037143855.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_026398235.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_903928175.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_037131875.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_037141555.1', 'OUTGROUP_Chthoniobacteraceae|UBA695|unknown|GH75_1|GB_GCA_903933715.1', 'OUTGROUP_Chthoniobacteraceae|JBAXSN01|unknown|GH75_1|GB_GCA_037130675.1', 'OUTGROUP_Chthoniobacteraceae|DATMFV01|unknown|GH75_1|GB_GCA_035555975.1', 'OUTGROUP_Chthoniobacteraceae|DATMFV01|unknown|GH75_1|GB_GCA_037189865.1']
+X tips by first label field: [('OUTGROUP_Verrucomicrobiaceae', 103), ('OUTGROUP_Chthoniobacteraceae', 99), ('Luteolibacter', 1)]
+matched tips by first label field and group: [(('Akkermansia', 'Akkermansia'), 187), (('Luteolibacter', 'FL:Luteolibacter'), 145), (('NOVEL', 'Amphibiicola'), 105), (('SW10', 'FL:SW10'), 33), (('Haloferula', 'FL:Haloferula'), 27), (('Oceaniferula', 'FL:Oceaniferula'), 19), (('Roseibacillus_B', 'FL:Roseibacillus_B'), 18), (('Rubritalea', 'FL:Rubritalea'), 16), (('UBA956', 'FL:UBA956'), 12), (('Roseibacillus', 'FL:Roseibacillus'), 5), (('WTJZ01', 'FL:WTJZ01'), 4), (('JAPKDA01', 'FL:JAPKDA01'), 2), (('UBA4581', 'FL:UBA4581'), 2), (('CAZNVW01_r232', 'CAZNVW01'), 1), (('JAXGLL01', 'FL:JAXGLL01'), 1), (('CALFBI01', 'FL:CALFBI01'), 1), (('CALLBE01', 'FL:CALLBE01'), 1), (('Persicirhabdus', 'FL:Persicirhabdus'), 1), (('CALFDI01', 'FL:CALFDI01'), 1), (('CAXIBU01', 'FL:CAXIBU01'), 1)]
+S13 genomes not in tree: {'Akkermansia': 159}
+tortoise bins in tree: []
+
+== splits (unrooted; a split is a clade under any root outside it)
+  Amphibiicola + CAZNVW01                       SPLIT  support 100/100  (106 tips)
+  Amphibiicola 105 only                         NOT a split (105 tips)
+  Akkermansia                                   SPLIT  support 100/100  (187 tips)
+  gut pair (Amphibiicola + CAZNVW01 + Akkermansia) SPLIT  support 100/100  (293 tips)
+  17 other genera (all free-living tips)        NOT a split (289 tips)
+  X (unmatched tips, outgroup families?)        NOT a split (203 tips)
+  gut pair + 17 other genera                    NOT a split (582 tips)
+  12 high-AAI clusters + CAZNVW01               SPLIT  support 99.9/100  (80 tips)
+  5 low-AAI clusters together                   NOT a split (26 tips)
+  C298                                          SPLIT  support -  (1 tips)
+  C286                                          SPLIT  support 100/100  (18 tips)
+  C294                                          SPLIT  support 100/100  (4 tips)
+  C296                                          SPLIT  support 100/100  (2 tips)
+  C300                                          SPLIT  support -  (1 tips)
+  C287                                          NOT a split (16 tips)
+  C289                                          SPLIT  support 100/100  (15 tips)
+  C288                                          SPLIT  support 100/100  (16 tips)
+  C294 + C296 + C300                            SPLIT  support 100/100  (7 tips)
+  C287 + C289                                   SPLIT  support 99.9/100  (31 tips)
+  cluster C287 not monophyletic (16 tips)
+
+== Amphibiicola subtree by species cluster (rooted outside it; support = SH-aLRT/UFBoot)
+((((((((((C289[15], C287[7])39.8/97, C287[9])99.9/100, C288[16])77.4/99, C291[7])100/100, (C295[2], C302[1])100/100)100/100, ((C297[1], (C290[7], C301[1])100/100)100/100, C293[5])88.8/100)100/100, ((C299[1], C292[7])100/100, CAZNVW01[1])100/100)99.9/100, (C294[4], (C296[2], C300[1])100/100)100/100)97.1/100, C286[18])90.9/99, C298[1])100/100
+
+== rooted on an X tip (Luteolibacter|GTDB_r226_rep|unknown|GH75_0|GB_GCA_031371445.1): ingroup by genus
+gut pair + 17 genera not a clade; whole tree:
+((((((((((((((((Akkermansia[187], Amphibiicola+CAZNVW01[106])100/100, X[202])100/100, ((((FL:SW10[33], FL:Roseibacillus[5])97/99, (FL:WTJZ01[4], FL:CALFBI01[1])88.7/77)81.8/57, (FL:Roseibacillus_B[18], FL:JAPKDA01[2])100/100)97.8/61, ((FL:UBA4581[2], FL:CALLBE01[1])100/99, (((FL:Oceaniferula[19], FL:Persicirhabdus[1])100/100, FL:Rubritalea[16])99.6/100, (FL:CALFDI01[1], FL:CAXIBU01[1])100/100)92.5/97)96/60)100/100)100/100, FL:JAXGLL01[1])100/100, FL:Haloferula[27])95.5/100, FL:UBA956[12])100/100, FL:Luteolibacter[8])100/100, FL:Luteolibacter[1])82.4/52, FL:Luteolibacter[14])97.2/53, FL:Luteolibacter[5])84.2/52, FL:Luteolibacter[27])99.4/86, FL:Luteolibacter[37])76.3/95, FL:Luteolibacter[1])100/100, FL:Luteolibacter[51])61.2/70, FL:Luteolibacter[1]))
+
+== rooted on UBA4581 tip (UBA4581|GTDB_r226_rep|unknown|GH75_1|GB_GCA_002386905.1, the Count root); everything else, by genus
+((((((((Akkermansia[187], Amphibiicola+CAZNVW01[106])100/100, X[202])100/100, (((((((((FL:Luteolibacter[37], ((FL:Luteolibacter[51], (X[1], FL:Luteolibacter[1])61.2/70)100/100, FL:Luteolibacter[1])76.3/95)99.4/86, FL:Luteolibacter[27])84.2/52, FL:Luteolibacter[5])97.2/53, FL:Luteolibacter[14])82.4/52, FL:Luteolibacter[1])100/100, FL:Luteolibacter[8])100/100, FL:UBA956[12])95.5/100, FL:Haloferula[27])100/100, FL:JAXGLL01[1])100/100)100/100, (((FL:SW10[33], FL:Roseibacillus[5])97/99, (FL:WTJZ01[4], FL:CALFBI01[1])88.7/77)81.8/57, (FL:Roseibacillus_B[18], FL:JAPKDA01[2])100/100)97.8/61)96/60, (((FL:Oceaniferula[19], FL:Persicirhabdus[1])100/100, FL:Rubritalea[16])99.6/100, (FL:CALFDI01[1], FL:CAXIBU01[1])100/100)92.5/97)100/99, FL:CALLBE01[1])100/100, FL:UBA4581[1]))
+
+== tortoise bins: repo grep
+  REPO/tables/TableS17_tortoise_aai_vs_type.tsv: UHM893.23051_R.bin.46	UHM1073.23039_R.bin.125	53.17	1208
+  REPO/tables/TableS17_tortoise_aai_vs_type.tsv: UHM893.41075_R.bin.111	UHM1073.23039_R.bin.125	53.21	1045
+== tortoise bins: GTDB-Tk summary files (time cap 240 s)
+  FILE /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/gh75_verru_evolution/gh75_tree_tip_summary.tsv
+  HDR  label	bin_id	family	genus	host_class	diet	protein_id	seq_len	GH20_count	GH123_count	CE11_count
+  ROW  UHM893.23051_R.bin.46|Akkermansiaceae|Unclassified|Reptile|Herbivore|k141_879813_10	UHM893.23051_R.bin.46	Akkermansiaceae	Unclassified	Reptile	Herbivore	k141_879813_10	503	7	1	1
+  FILE /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/gh75_verru_evolution/gh75_tree_tip_summary.tsv
+  HDR  label	bin_id	family	genus	host_class	diet	protein_id	seq_len	GH20_count	GH123_count	CE11_count
+  ROW  UHM893.41075_R.bin.111|Akkermansiaceae|Unclassified|Reptile|Herbivore|k141_737597_2	UHM893.41075_R.bin.111	Akkermansiaceae	Unclassified	Reptile	Herbivore	k141_737597_2	503	5	1	1
+  (not a dir: /bigdata/stajichlab/lshad003/Fecal/results)
+  (not a dir: /bigdata/stajichlab/lshad003/ch3-chitin-evolution/Fecal/results)
+  rows found: 2
+
+== GCF_040616545.1
+  REPO/tables/TableS11_ppp_tblastn_hits.tsv: RS_GCF_040616545.1	Akkermansia	0	0	0	0	not searched	11	62.8	529	0
+  REPO/tables/TableS13_nitrogen_genes.tsv: RS_GCF_040616545.1	Akkermansia	Akkermansia	yes	0	NA	NA	0	NA	NA	0	0	0	2	0	2	0	0	0	11
+  REPO/tables/TableS6_genus_boundary_metrics.tsv: Akkermansia (reference RS_GCF_040616545.1)	RS_GCF_040616545.1	56.77		52.52
+  REPO/docs/data.json: {"newick":"((OUTGROUP_Chthoniobacteraceae_99genomes:1.08638,OUTGROUP_Verrucomicrobiaceae_103genomes:1.00997)100/100:0.14206,(((((SW10_33genomes:0.527831,Roseibacillus_5genomes:0.514434)99.5/99:0.0669616,Roseibacillus_B_18genomes:0.791342)97.9/71:0.0557934,(WTJZ01_4genomes:0.796723,(Oceaniferula_19ge
+  REPO/docs/checks/akk_complete_check.txt:   RS_GCF_040616545.1	Complete Genome	1	none	ISOLATE9
+  REPO/docs/checks/akk_complete_check.txt:   RS_GCF_040616545.1	Complete Genome	1	none	ISOLATE9
+  REPO/docs/checks/pocp_type_anchor.tsv: Akkermansia	RS_GCF_040616545.1	1264	1281	2407	2439	52.52
+  organism: Akkermansia muciniphila | strain/isolate: {'strain': 'AKK-TMU'}
+  assembly: ASM4061654v1 | level: Complete Genome | type material: None
+  biosample attrs: [('strain', 'AKK-TMU'), ('host', 'Homo sapiens'), ('isolation_source', 'fences'), ('geo_loc_name', 'not collected')]
+
+== GCA_964576595.1 lines in repo tables/docs
+
+== repo tables whose header has AAI
+  TableS16_amphibian_akk_vs_dali_refs.tsv: amphibian_genome	ref_accession	ref_species	dali_clade	AAI_pct	n_RBH
+  TableS17_tortoise_aai_vs_type.tsv: query_genome	reference_type_genome	AAI_pct	n_RBH
+  TableS6_genus_boundary_metrics.tsv: genus	representative_genome	AAI_pct_to_type_genome	AAI_range	POCP_pct_to_type_genome	POCP_range	n_proteins_representative
+
+DONE

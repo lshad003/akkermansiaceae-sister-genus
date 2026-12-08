@@ -347,3 +347,7 @@ Generated from the build manifest (244 scripts).
 | 243 | `scripts/243_fig_ppp_operon_v3.py` | zwf and opcA arrangement by genus, drawn from the linkage table |
 | 244 | `scripts/244_ms_check_section31.py` | Read-only checks behind the manuscript Section 3.1 edits (2026-11-16, v2: exact paths). |
 | 245 | `scripts/245_check_gh46_freeliving.py` | GH46 prevalence in Amphibiicola, Akkermansia and the 280 free-living genomes (10 genera of repo 59); output `docs/checks/245_gh46_freeliving.txt` |
+| 246 | `scripts/246_check_tree785_topology.py` | bac120 785-tip tree: sister relationships under the outgroup root and the UBA4581 root, Amphibiicola cluster order, C287 monophyly; tortoise bins; identity of GCF_040616545.1; output `docs/checks/246_tree785_topology.txt` |
+| 247 | `scripts/247_check_lowaai_clusters.py` | AAI of each Amphibiicola species cluster to the type genome; the five clusters below 65%; output `docs/checks/247_lowaai_clusters.txt` |
+| 248 | `scripts/248_optionA_outgroup.py` | Outgroup check of the polarity categories: Verrucomicrobiaceae proteins assigned to orthogroups by best DIAMOND hit; presence per category; output `docs/checks/248_optionA_outgroup_summary.txt` |
+| 249 | `jobs/249_run_optionA_outgroup.sbatch` | SLURM job for 248 (prep, DIAMOND makedb and blastp, summary); outgroup presence for each orthogroup; output `tables/og_outgroup_presence.tsv` |

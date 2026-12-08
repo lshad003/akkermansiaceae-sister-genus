@@ -1,0 +1,16 @@
+outgroup genera with a proteome: 12
+outgroup proteomes: {'Verrucomicrobiaceae': 77}
+outgroup proteins with a best hit: 272493; passing filters: 221181
+
+Orthogroups with an assigned protein in the outgroup proteomes, by category
+criteria: >=1 outgroup genome; >=2 outgroup genera; >=10% of the genomes of a family with >=5 proteomes (Verrucomicrobiaceae); >=1 genome in each family
+  B_lost_at_gut_ancestor   n=1047   >=1 genome:  801 (76.5%)  >=2 genera:  717 (68.5%)  >=10%:  639 (61.0%)  both families:    0
+  shared_gut               n=1026   >=1 genome:  951 (92.7%)  >=2 genera:  926 (90.3%)  >=10%:  892 (86.9%)  both families:    0
+  A_lost_in_Akkermansia    n=57     >=1 genome:   44 (77.2%)  >=2 genera:   40 (70.2%)  >=10%:   39 (68.4%)  both families:    0
+  C_Akkermansia_enriched   n=34     >=1 genome:    5 (14.7%)  >=2 genera:    4 (11.8%)  >=10%:    5 (14.7%)  both families:    0
+  D_novel_specific         n=55     >=1 genome:    6 (10.9%)  >=2 genera:    3 (5.5%)  >=10%:    1 (1.8%)  both families:    0
+
+pgl OG0001762: Verrucomicrobiaceae 73 of 77 genomes, Chthoniobacteraceae 0 of 0
+
+wrote /bigdata/stajichlab/lshad003/ch3-chitin-evolution/results/optionA_outgroup/og_outgroup_presence.tsv
+DONE

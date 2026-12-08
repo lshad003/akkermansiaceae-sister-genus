@@ -1,0 +1,38 @@
+type genome cluster: C288 | genomes in S2: 105
+candidate files: 14
+
+== FILE CH3/results/within_genus_aai/within_genus_aai_to_type_v2.tsv
+   header: genome	reference_type_genome	AAI_pct	n_RBH
+   rows pairing the type genome with an Amphibiicola genome: 104
+   column: AAI_pct
+     C298  n=1   min 60.38  max 60.38  <65
+     C286  n=18  min 62.49  max 63.42  <65
+     C296  n=2   min 62.85  max 62.87  <65
+     C294  n=4   min 62.88  max 63.09  <65
+     C300  n=1   min 63.19  max 63.19  <65
+     C292  n=7   min 67.31  max 68.17
+     C299  n=1   min 67.64  max 67.64
+     C293  n=5   min 74.50  max 75.27
+     C290  n=7   min 74.62  max 75.93
+     C301  n=1   min 75.28  max 75.28
+     C297  n=1   min 75.30  max 75.30
+     C302  n=1   min 78.53  max 78.53
+     C295  n=2   min 78.71  max 78.92
+     C287  n=16  min 90.02  max 91.73
+     C291  n=7   min 90.62  max 90.97
+     C289  n=15  min 90.83  max 91.65
+     C288  n=15  min 98.65  max 99.97
+
+== FILE CH3/results/within_genus_aai/within_genus_aai_to_type.tsv
+   header: genome	reference_type_genome	AAI_pct	n_RBH
+   rows pairing the type genome with an Amphibiicola genome: 1
+   column: AAI_pct
+     C289  n=1   min 91.43  max 91.43
+
+== FILE CH3/results/c302_aai_pocp/c302_aai_pocp.tsv
+   header: comparison	genome_a	genome_b	cluster	AAI	n_RBH	POCP
+   rows pairing the type genome with an Amphibiicola genome: 1
+   column: AAI
+     C302  n=1   min 79.26  max 79.26
+
+DONE
